@@ -1,0 +1,2 @@
+h in 0..20000 with h+{0,1,2,4,5} all Allowed: [0] 1
+minimal obstructing subset (0, 1, 2)

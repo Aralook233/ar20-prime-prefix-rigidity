@@ -1,0 +1,10 @@
+h=20: z=19 Z=[3, 6, 9, 11, 12, 15, 16, 18, 21, 23, 24, 26, 27, 30, 31, 33, 36, 37, 39]; coloop-union rows=[3, 12, 15, 21, 26, 27, 30, 31, 36]; loops=[11, 15, 16, 21, 23, 26, 30]
+h=20 N=40 m=10 z=19 coloop-union=[3, 12, 15, 21, 26, 27, 30, 31, 36] candidates=[6, 9, 11, 16, 18, 23, 24, 33, 37, 39] (10), C(nc,m)=1
+   starting with 1 subsets
+   all eliminated after 1 H
+   RESULT: {'h': 20, 'N': 40, 'total': 1, 'found': None, 'common_basis_count': 0, 'exhausted': True, 'elapsed': 0.0}
+h=22: z=22 Z=[3, 6, 9, 11, 12, 15, 16, 18, 21, 23, 24, 26, 27, 30, 31, 33, 36, 37, 39, 41, 42, 44]; coloop-union rows=[6, 12, 15, 26, 27, 30, 31, 33, 36, 41, 44]; loops=[12, 15, 16, 21, 23, 30, 33, 44]
+h=22 N=44 m=11 z=22 coloop-union=[6, 12, 15, 26, 27, 30, 31, 33, 36, 41, 44] candidates=[3, 9, 11, 16, 18, 21, 23, 24, 37, 39, 42] (11), C(nc,m)=1
+   starting with 1 subsets
+   all eliminated after 1 H
+   RESULT: {'h': 22, 'N': 44, 'total': 1, 'found': None, 'common_basis_count': 0, 'exhausted': True, 'elapsed': 0.0}

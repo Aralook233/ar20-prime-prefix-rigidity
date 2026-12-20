@@ -1,0 +1,618 @@
+===== BEGIN Ar20Reduction.lean at 2026-12-19T21:29:42.7992793+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+F:\GoldBach\markel-lean\Ar20Reduction.lean:146:34: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hh, hh0]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+===== END Ar20Reduction.lean exit=0 seconds=44.7 =====
+===== BEGIN Ar20M9.lean at 2026-12-19T21:30:27.6989596+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+F:\GoldBach\markel-lean\Ar20M9.lean:68:28: warning: Variable name `hpal` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpal
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+F:\GoldBach\markel-lean\Ar20M9.lean:115:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+===== END Ar20M9.lean exit=0 seconds=48.5 =====
+===== BEGIN Ar20Bridge.lean at 2026-12-19T21:31:16.4197553+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+F:\GoldBach\markel-lean\Ar20Bridge.lean:10:16: warning: This simp argument is unused:
+  Polynomial.finsetSum_coeff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polyOf, Polynomial.coeff_X_pow, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Bridge.lean:10:68: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polyOf, Polynomial.finsetSum_coeff, Polynomial.coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Bridge.lean:153:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:161:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:167:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:133:40: warning: Variable name `hWE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hWE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+F:\GoldBach\markel-lean\Ar20Bridge.lean:191:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:199:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:205:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:170:40: warning: Variable name `hWE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hWE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+F:\GoldBach\markel-lean\Ar20Bridge.lean:273:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:285:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:317:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:326:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:332:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:337:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:345:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:348:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Bridge.lean:349:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+===== END Ar20Bridge.lean exit=0 seconds=47.3 =====
+===== BEGIN Ar20Gcd.lean at 2026-12-19T21:32:04.1008962+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+===== END Ar20Gcd.lean exit=0 seconds=46.4 =====
+===== BEGIN Ar20Final.lean at 2026-12-19T21:32:50.7623956+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+===== END Ar20Final.lean exit=0 seconds=45.5 =====
+===== BEGIN Ar20Kernel.lean at 2026-12-19T21:33:36.7443760+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+F:\GoldBach\markel-lean\Ar20Kernel.lean:32:5: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+F:\GoldBach\markel-lean\Ar20Kernel.lean:326:33: warning: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_range_succ, add_left_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Kernel.lean:326:43: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_range_succ, add_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Kernel.lean:326:58: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_range_succ, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Kernel.lean:341:33: warning: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_range_succ, add_left_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Kernel.lean:341:43: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_range_succ, add_comm, add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Kernel.lean:547:54: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+F:\GoldBach\markel-lean\Ar20Kernel.lean:556:5: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+===== END Ar20Kernel.lean exit=0 seconds=48.0 =====
+===== BEGIN Ar20Mod3.lean at 2026-12-19T21:34:25.3214850+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+F:\GoldBach\markel-lean\Ar20Mod3.lean:35:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Mod3.lean:40:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Mod3.lean:48:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Mod3.lean:57:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Mod3.lean:89:9: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+===== END Ar20Mod3.lean exit=0 seconds=45.2 =====
+===== BEGIN Ar20LowWindowConditional.lean at 2026-12-19T21:35:10.8834508+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+===== END Ar20LowWindowConditional.lean exit=0 seconds=50.2 =====
+===== BEGIN Ar20Dir15Block.lean at 2026-12-19T21:36:01.2695771+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+F:\GoldBach\markel-lean\Ar20Dir15Block.lean:69:15: warning: This simp argument is unused:
+  this
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Dir15Block.lean:129:19: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+F:\GoldBach\markel-lean\Ar20Dir15Block.lean:187:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+===== END Ar20Dir15Block.lean exit=0 seconds=40.6 =====
+===== BEGIN Ar20Endpoint.lean at 2026-12-19T21:36:42.3072717+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:257:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:260:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:265:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:278:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:284:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:284:45: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:286:51: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:316:20: warning: This simp argument is unused:
+  this
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq, hkp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:352:19: warning: This simp argument is unused:
+  hv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hv0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:366:19: warning: This simp argument is unused:
+  hv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hv0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:472:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:478:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:482:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:534:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:536:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+F:\GoldBach\markel-lean\Ar20Endpoint.lean:669:45: warning: Variable name `hS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+===== END Ar20Endpoint.lean exit=0 seconds=55.0 =====
+===== BEGIN Ar20FiniteBase.lean at 2026-12-19T21:37:37.6707258+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+'Conjectures.TriangleLogSaving.FINITE_BASE' depends on axioms: [propext, Classical.choice, Quot.sound]
+===== END Ar20FiniteBase.lean exit=0 seconds=263.2 =====
+===== BEGIN Ar20PrimeComplete.lean at 2026-12-19T21:42:01.4048167+08:00 =====
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+===== END Ar20PrimeComplete.lean exit=0 seconds=63.9 =====

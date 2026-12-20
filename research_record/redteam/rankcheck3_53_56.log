@@ -1,0 +1,5 @@
+h=53 Hcount=67108864 bad(dim!=1)=0 elapsed=268.9
+h=54 Hcount=134217728 bad(dim!=1)=0 elapsed=753.3
+h=55 Hcount=134217728 bad(dim!=1)=0 elapsed=1235.8
+h=56 Hcount=268435456 bad(dim!=1)=0 elapsed=2117.4
+TOTAL BAD 0

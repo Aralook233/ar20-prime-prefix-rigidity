@@ -1,0 +1,64 @@
+=== scan coverage ===
+TMAX 16 MM 30000 #candidate T (t<=16) 58 total orbits 8798
+candidate T by t: [(2, 1), (3, 1), (4, 2), (5, 1), (6, 3), (7, 1), (8, 4), (9, 2), (10, 5), (11, 3), (12, 16), (13, 1), (14, 5), (15, 5), (16, 8)]
+candidate orders T>1 with ord_T(2)=t, t<=28:
+ counts: [1, 1, 1, 2, 1, 3, 1, 4, 2, 5, 3, 16, 1, 5, 5, 8, 1, 24, 1, 38, 9, 11, 3, 68, 6, 5, 4, 54] total incl T=1 283 nontrivial 282
+
+=== validation against dir13 factor_high12 (h>=12) ===
+rows 362 mismatches for T with t<=16: 0
+dir13 orders with t>16 or T=1 (not in t<=16 scan): [(1, 1), (171, 18), (513, 18), (2049, 22)]
+
+=== observed H orders (dir13, 362 rows h>=12) ===
+ T=    1 t= 1 #m= 130
+ T=    3 t= 2 #m= 166
+ T=    7 t= 3 #m=  52
+ T=    5 t= 4 #m= 100
+ T=   15 t= 4 #m=  15
+ T=   31 t= 5 #m=  49
+ T=   21 t= 6 #m=   8
+ T=   63 t= 6 #m=  22
+ T=  127 t= 7 #m=  16
+ T=   17 t= 8 #m=  62
+ T=   51 t= 8 #m=   1
+ T=   85 t= 8 #m=   2
+ T=  255 t= 8 #m=   5
+ T=  511 t= 9 #m=   3
+ T=   11 t=10 #m=  11
+ T=   33 t=10 #m=  41
+ T=  341 t=10 #m=   1
+ T= 1023 t=10 #m=   1
+ T=   13 t=12 #m=   7
+ T=   65 t=12 #m=  38
+ T=   43 t=14 #m=   2
+ T=  129 t=14 #m=  12
+ T=  257 t=16 #m=   2
+ T=  171 t=18 #m=   1
+ T=  513 t=18 #m=   1
+ T= 2049 t=22 #m=   1
+
+=== parity-forced orders (index <=2, non-selfreciprocal, squarefree) for t<=28 ===
+parity-forced orders predicting even m (i=1 primes, i=2 non-selfrec primes): [3, 7, 5, 11, 23, 13, 19, 47, 29]
+ ... predicting odd m (i=2 non-selfrec squarefree composites): [15, 21, 35, 39, 55, 69, 87]
+other index<=2 (selfrec i=2: no forced parity; or saturation-excluded): [(9, 6, 1, True, False), (17, 8, 2, True, True), (33, 10, 2, True, True), (45, 12, 2, False, False), (27, 18, 1, True, False), (57, 18, 2, True, True), (25, 20, 1, True, False), (41, 20, 2, True, True), (75, 20, 2, False, False), (49, 21, 2, False, False)]
+observed H parity counts for these T (t<=16 scan):
+  T=   3 pred=even obs even=7459 odd=0
+  T=   7 pred=even obs even=461 odd=0
+  T=   5 pred=even obs even=1968 odd=0
+  T=  11 pred=even obs even=25 odd=0
+  T=  23 pred=even obs even=0 odd=0
+  T=  13 pred=even obs even=7 odd=0
+  T=  19 pred=even (t>16, not scanned)
+  T=  47 pred=even (t>16, not scanned)
+  T=  29 pred=even (t>16, not scanned)
+  T=  15 pred=odd obs even=0 odd=123
+  T=  21 pred=odd obs even=0 odd=8
+  T=  35 pred=odd obs even=0 odd=0
+  T=  39 pred=odd obs even=0 odd=0
+  T=  55 pred=odd (t>16, not scanned)
+  T=  69 pred=odd (t>16, not scanned)
+  T=  87 pred=odd (t>16, not scanned)
+
+=== random-orbit model and gate ===
+admissible T with model expectation >1 and no occurrence (t<=16): []
+saturation-inconsistent T with model expectation >1: [(9, 6, 468.75, 0)]
+all observed H orders among t<=16 are admissible: True

@@ -1,0 +1,47 @@
+m=10 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=11 h=3 T=4 T0=1 #simpleRootsQ=1 rootsQ=[0] runQ=0 delta=1 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=12 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=13 h=2 T=2 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=1 minwt=1 maxwt=1
+m=15 h=4 T=4 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=3 minwt=1 maxwt=3
+m=18 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=19 h=4 T=4 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=3 minwt=1 maxwt=3
+m=20 h=4 T=5 #rootsH=4 rootsH=[1, 2, 3, 4] runQ=1 delta=2 delta_valid=True #properG=3 minwt=2 maxwt=4
+m=24 h=10 T=35 #rootsH=10 rootsH=[5, 7, 10, 14, 15, 20, 21, 25, 28, 30] runQ=9 delta=10 delta_valid=True #properG=31 minwt=10 maxwt=30
+m=26 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=27 h=3 T=4 T0=1 #simpleRootsQ=1 rootsQ=[0] runQ=0 delta=1 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=30 h=4 T=6 T0=3 #simpleRootsQ=1 rootsQ=[0] runQ=1 delta=2 delta_valid=True #properG=3 minwt=2 maxwt=4
+m=31 h=4 T=4 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=3 minwt=1 maxwt=3
+m=34 h=6 T=15 #rootsH=6 rootsH=[3, 5, 6, 9, 10, 12] runQ=5 delta=6 delta_valid=True #properG=7 minwt=6 maxwt=12
+m=35 h=2 T=2 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=1 minwt=1 maxwt=1
+m=41 h=2 T=2 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=1 minwt=1 maxwt=1
+m=42 h=6 T=15 #rootsH=6 rootsH=[3, 5, 6, 9, 10, 12] runQ=5 delta=6 delta_valid=True #properG=7 minwt=6 maxwt=12
+m=46 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=48 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=50 h=4 T=5 #rootsH=4 rootsH=[1, 2, 3, 4] runQ=1 delta=2 delta_valid=True #properG=3 minwt=2 maxwt=4
+m=53 h=4 T=4 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=3 minwt=1 maxwt=3
+m=54 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=56 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=57 h=3 T=4 T0=1 #simpleRootsQ=1 rootsQ=[0] runQ=0 delta=1 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=60 h=8 T=30 T0=15 #simpleRootsQ=13 rootsQ=[0, 1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14] runQ=9 delta=10 delta_valid=True #properG=15 minwt=10 maxwt=24
+m=61 h=5 T=8 T0=1 #simpleRootsQ=1 rootsQ=[0] runQ=0 delta=1 delta_valid=True #properG=3 minwt=2 maxwt=6
+m=62 h=4 T=5 #rootsH=4 rootsH=[1, 2, 3, 4] runQ=1 delta=2 delta_valid=True #properG=3 minwt=2 maxwt=4
+m=64 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=65 h=3 T=4 T0=1 #simpleRootsQ=1 rootsQ=[0] runQ=0 delta=1 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=67 h=9 T=15 #rootsH=9 rootsH=[0, 1, 2, 4, 7, 8, 11, 13, 14] runQ=2 delta=3 delta_valid=True #properG=15 minwt=4 maxwt=10
+m=69 h=2 T=2 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=1 minwt=1 maxwt=1
+m=70 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=71 h=3 T=4 T0=1 #simpleRootsQ=1 rootsQ=[0] runQ=0 delta=1 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=72 h=6 T=15 #rootsH=6 rootsH=[3, 5, 6, 9, 10, 12] runQ=5 delta=6 delta_valid=True #properG=7 minwt=6 maxwt=12
+m=73 h=3 T=4 T0=1 #simpleRootsQ=1 rootsQ=[0] runQ=0 delta=1 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=74 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=77 h=2 T=2 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=1 minwt=1 maxwt=1
+m=78 h=6 T=15 #rootsH=6 rootsH=[3, 5, 6, 9, 10, 12] runQ=5 delta=6 delta_valid=True #properG=7 minwt=6 maxwt=12
+m=79 h=4 T=4 T0=1 #simpleRootsQ=0 rootsQ=[] runQ=0 delta=1 delta_valid=True #properG=3 minwt=1 maxwt=3
+m=90 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=100 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=110 h=6 T=12 T0=3 #simpleRootsQ=3 rootsQ=[0, 1, 2] runQ=0 delta=1 delta_valid=True #properG=7 minwt=4 maxwt=8
+m=140 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=160 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=180 h=2 T=3 #rootsH=2 rootsH=[1, 2] runQ=1 delta=2 delta_valid=True #properG=1 minwt=2 maxwt=2
+m=200 h=4 T=5 #rootsH=4 rootsH=[1, 2, 3, 4] runQ=1 delta=2 delta_valid=True #properG=3 minwt=2 maxwt=4
+m=240 h=4 T=6 T0=3 #simpleRootsQ=1 rootsQ=[0] runQ=1 delta=2 delta_valid=True #properG=3 minwt=2 maxwt=4

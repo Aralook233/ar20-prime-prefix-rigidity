@@ -1,0 +1,6 @@
+t=253 done total=8192 badV=0 badU=0 elapsed=6.4
+t=259 done total=16384 badV=0 badU=0 elapsed=14.2
+t=260 done total=24576 badV=0 badU=0 elapsed=22.2
+t=269 done total=90112 badV=0 badU=0 elapsed=86.2
+t=272 done total=155648 badV=0 badU=0 elapsed=151.9
+t=277 done total=286720 badV=0 badU=0 elapsed=283.6

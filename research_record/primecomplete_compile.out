@@ -1,0 +1,28 @@
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+

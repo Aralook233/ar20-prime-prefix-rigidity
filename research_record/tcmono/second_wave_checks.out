@@ -1,0 +1,8 @@
+t 88 x 83 |B(S,t)| 79 L(A') nonzero? True weight L(A') 3 Bk nonzero at [21, 45, 69]
+  S'= [14, 38, 62]  pairwise distances= [24, 48]
+t 145 x 122 |B(S,t)| 128 L(A') nonzero? True weight L(A') 4 Bk nonzero at [3, 11, 70, 84]
+  S'= [38, 52, 119, 133]  pairwise distances= [14, 67, 81, 95]
+audit dim C = 2 n 861 rank 859
+repaired audit dim C = 1 n 867 rank 866
+repaired audit minus 2254 dim C = 1
+t88: max B_88 85 counterexample D=83 g=5, gap to previous true prime exponent= 6

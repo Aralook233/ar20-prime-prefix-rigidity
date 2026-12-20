@@ -1,0 +1,4 @@
+t range 55 1000 count 274
+done 100 / 274 last 365 elapsed 0.4
+done 200 / 274 last 724 elapsed 3.6
+TOTAL 274 bad 0

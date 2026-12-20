@@ -1,0 +1,2 @@
+h=20 N=40: sampled 300 random m-row bases; coverage mean 299.6 max 368 min 235 zeros 0 (0.9s)
+   greedy cover from sample: size 12 covered 1024/1024

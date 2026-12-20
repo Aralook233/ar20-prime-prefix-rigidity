@@ -1,0 +1,15 @@
+S30 n 29 D 55 rank-verdict False bad-a 14
+  dual w nontrivial? True T size 12 missing nonzero residues {3: [2], 5: [3], 7: [3, 5], 11: [6, 10]}
+  dual w nontrivial? True T size 12 missing nonzero residues {3: [2], 5: [3], 7: [3, 5], 11: [6, 10]}
+random n 8 D 77 rank-verdict False cover-verdict False AGREE True bad-a=133
+random n 8 D 88 rank-verdict False cover-verdict False AGREE True bad-a=17
+random n 12 D 68 rank-verdict False cover-verdict False AGREE True bad-a=197
+random n 10 D 89 rank-verdict False cover-verdict False AGREE True bad-a=67
+random n 12 D 88 rank-verdict False cover-verdict False AGREE True bad-a=38
+random n 10 D 73 rank-verdict True cover-verdict True AGREE True 
+random n 12 D 80 rank-verdict True cover-verdict True AGREE True 
+random n 8 D 85 rank-verdict False cover-verdict False AGREE True bad-a=77
+random n 12 D 73 rank-verdict False cover-verdict False AGREE True bad-a=157
+random n 8 D 89 rank-verdict False cover-verdict False AGREE True bad-a=32
+random n 8 D 85 rank-verdict True cover-verdict True AGREE True 
+random n 10 D 89 rank-verdict False cover-verdict False AGREE True bad-a=130

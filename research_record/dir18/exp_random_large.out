@@ -1,0 +1,13 @@
+Random-h test of V(S_m) for large actual prefixes.
+For each m: S=S_of_m(m), D=max(S), n=len(S); h sampled = 30 random values
+from [1,D] plus {1,2,3}; for each t=D+h computed rank of B(S,t) rows.
+
+m 300  D 992    n 299   bad_random_h []   time 0.6s
+m 500  D 1784   n 499   bad_random_h []   time 2.2s
+m 800  D 3065   n 799   bad_random_h []   time 7.0s
+m 1000 D 3958   n 999   bad_random_h []   time 12.0s
+m 1500 D 6275   n 1499  bad_random_h []   time 27.9s
+m 2000 D 8693   n 1999  bad_random_h []   time 55.2s
+m 3000 D 13723  n 2999  bad_random_h []   time 135.8s
+
+(random.seed(7); script fragment reproduced in exp_random_large.py)

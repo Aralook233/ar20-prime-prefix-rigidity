@@ -1,0 +1,39 @@
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+ar20_work\dir1\_decide_small4.lean:84:32: error: Tactic `decide` failed to reduce
+  @decide (good 0 0 = true) (instDecidableEqBool (good 0 0) true)
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqBool`, `instDecidableEqNat`, `Bool.decEq`, and `Nat.decEq`, reduction got stuck at
+  (computeRank 0 0).beq (0 / 2)
+ar20_work\dir1\_decide_small4.lean:85:32: error: Tactic `decide` failed to reduce
+  @decide (good 2 0 = true) (instDecidableEqBool (good 2 0) true)
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqBool`, `instDecidableEqNat`, `Bool.decEq`, and `Nat.decEq`, reduction got stuck at
+  (computeRank 2 0).beq (2 / 2)

@@ -1,0 +1,25 @@
+import Ar20LowWindowConditional
+open Polynomial
+open scoped BigOperators
+#check @Polynomial.coeff_reflect
+#check @Polynomial.reflect_mul
+#check @Polynomial.reflect_reflect
+#check @Polynomial.reflect_sum
+#check @Finset.sup_id_eq_max
+#check @Finset.le_sup
+#check @Finset.sup_le
+#check @Finset.Ico_succ_right
+#check @Finset.Ico_succ_left
+#check @Finset.mem_Ico
+#check @Finset.sum_mul
+#check @Polynomial.finsetSum_coeff
+#check @Polynomial.coeff_X_pow
+#check @Polynomial.mul_coeff
+#check @Finset.max'_mem
+#check @Nat.nth_strictMono
+#check @Nat.nth_mem_of_infinite
+#check @Nat.nth_prime_zero_eq_two
+#check @Nat.nth_prime_one_eq_three
+#check @Finset.image_subset_iff
+#check @Finset.filter_subset
+#check @Finset.card_image_of_injOn

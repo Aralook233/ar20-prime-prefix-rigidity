@@ -1,0 +1,16 @@
+TMAX 8 MM 300
+T t norb selfrec_pairs cntA cntH firstA firstH lastA lastH runsA runsH
+3 2 1 1 73 73 4 4 298 298 73 73
+7 3 2 0 31 3 5 24 265 138 31 3
+5 4 1 1 22 22 20 20 298 298 22 22
+15 4 2 0 15 1 30 67 300 67 15 1
+31 5 6 0 21 0 6 None 294 None 21 0
+9 6 1 1 0 0 None None None None 0 0
+21 6 2 0 7 0 129 None 294 None 7 0
+63 6 6 0 15 0 7 None 276 None 15 0
+127 7 18 0 22 0 59 None 296 None 19 0
+17 8 2 2 1 1 155 155 155 155 1 1
+51 8 4 0 1 0 31 None 31 None 1 0
+85 8 8 0 2 0 87 None 147 None 2 0
+255 8 16 0 8 0 38 None 296 None 7 0
+1 1 1 1 149 149 3 3 299 299 149 149

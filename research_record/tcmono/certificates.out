@@ -1,0 +1,37 @@
+======================================================================
+t 88 2t+3 179 prime? True
+S [14, 38, 62, 83] n 4 D 83
+all Allowed? True
+x 83 x in S True x composite exponent? True x in B_t? False
+S t-complete? False  missing true primes: [0, 1, 2, 4, 5, 7, 8, 10, 13, 17] ... count 36
+Pcond(S,t,maxS): rank 3 target 3 => True
+S\x = [14, 38, 62] D= 62 : rank 1 target 2 => False
+dim C_{S'} = 2 (nullspace basis size 2 ;  rows 60 )
+|B(S,t)| 79
+rank L|_{C_{S'}} = 2  dim C = 2  (injective: True )
+all elements of C_{S'} (as S' subsets):
+    [14, 62]
+    [38]
+t-complete hull S cup B_t: n 40 rank 39 target 39 => Pcond True
+  hull \ x rank 38 target 38 => Pcond True
+======================================================================
+t 145 2t+3 293 prime? True
+S [38, 52, 119, 122, 133] n 5 D 133
+all Allowed? True
+x 122 x in S True x composite exponent? True x in B_t? False
+S t-complete? False  missing true primes: [0, 1, 2, 4, 5, 7, 8, 10, 13, 14] ... count 56
+Pcond(S,t,maxS): rank 4 target 4 => True
+S\x = [38, 52, 119, 133] D= 133 : rank 2 target 3 => False
+dim C_{S'} = 2 (nullspace basis size 2 ;  rows 129 )
+|B(S,t)| 128
+rank L|_{C_{S'}} = 2  dim C = 2  (injective: True )
+all elements of C_{S'} (as S' subsets):
+    [38, 133]
+    [52, 119]
+t-complete hull S cup B_t: n 61 rank 60 target 60 => Pcond True
+  hull \ x rank 59 target 59 => Pcond True
+======================================================================
+audit S: n 861 D 2309 t-complete at 2330? False
+audit at 2330 rank 859 target 860
+audit minus 2254 rank 859 target 859 => Pcond True
+audit minus 83 rank 859 target 859 => Pcond True

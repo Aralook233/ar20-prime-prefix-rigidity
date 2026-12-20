@@ -1,0 +1,17 @@
+D 10387 n 3446 base 2340
+rows built 2.4
+pass t 10393 B 6946 ratioB 2.016 rank 3445
+pass t 10394 B 6946 ratioB 2.016 rank 3445
+pass t 10400 B 6949 ratioB 2.017 rank 3445
+FAIL t 10409 g 22 B 6954 ratioB 2.018 rank 3444 n-1 3445
+FAIL t 10424 g 37 B 6961 ratioB 2.02 rank 3443 n-1 3445
+FAIL t 10469 g 82 B 6978 ratioB 2.025 rank 3439 n-1 3445
+FAIL t 10514 g 127 B 6995 ratioB 2.03 rank 3443 n-1 3445
+FAIL t 10529 g 142 B 7002 ratioB 2.032 rank 3441 n-1 3445
+FAIL t 10559 g 172 B 7009 ratioB 2.034 rank 3443 n-1 3445
+FAIL t 10574 g 187 B 7015 ratioB 2.036 rank 3441 n-1 3445
+FAIL t 10589 g 202 B 7021 ratioB 2.037 rank 3444 n-1 3445
+FAIL t 10634 g 247 B 7038 ratioB 2.042 rank 3444 n-1 3445
+FAIL t 10664 g 277 B 7046 ratioB 2.045 rank 3444 n-1 3445
+FAIL t 10679 g 292 B 7052 ratioB 2.046 rank 3438 n-1 3445
+FAIL t 10694 g 307 B 7059 ratioB 2.048 rank 3438 n-1 3445

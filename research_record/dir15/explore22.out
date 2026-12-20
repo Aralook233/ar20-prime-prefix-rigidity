@@ -1,0 +1,11 @@
+m 30 n 29 D 55 bad-like dims [1, 2, 3] c_max= 4 at t 167 elapsed 0.1
+m 31 n 30 D 62 bad-like dims [1, 2] c_max= 10 at t 137 elapsed 0.2
+m 32 n 31 D 64 bad-like dims [1] c_max= 1000000000 at t None elapsed 0.3
+m 33 n 32 D 67 bad-like dims [1, 2] c_max= 12 at t 1219 elapsed 0.4
+m 34 n 33 D 68 bad-like dims [1, 2] c_max= 10 at t 893 elapsed 0.6
+m 35 n 34 D 73 bad-like dims [1] c_max= 1000000000 at t None elapsed 0.7
+m 36 n 35 D 74 bad-like dims [1] c_max= 1000000000 at t None elapsed 0.9
+m 37 n 36 D 77 bad-like dims [1] c_max= 1000000000 at t None elapsed 1.1
+m 38 n 37 D 80 bad-like dims [1, 2] c_max= 13 at t 802 elapsed 1.2
+m 39 n 38 D 82 bad-like dims [1, 2] c_max= 12 at t 487 elapsed 1.4
+m 40 n 39 D 85 bad-like dims [1] c_max= 1000000000 at t None elapsed 1.6

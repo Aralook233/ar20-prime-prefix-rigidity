@@ -1,0 +1,9 @@
+M 1155 |R| 480 |F| 675
+rho(r)=1152-r mod M preserves R: True
+rho fixed points in R: 0
+dim of rho-invariant subspace: 240
+rank distribution over all 480 admissible T: Counter({240: 480})
+T=62: #rows 675 rank 240
+rank(rows + invariant basis): 240
+=> invariant subspace is exactly the kernel; nullity 240
+full cyclic row rank: 240 nullity 240

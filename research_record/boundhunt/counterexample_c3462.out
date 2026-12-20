@@ -1,0 +1,17 @@
+n 940 D 3457 tested 122 failing t count 14
+{'t': 3479, 'g': 22, 'B': 2530, 'ratioB': 2.6914893617021276, 'rankB': 935, 'target': 939} P False
+{'t': 3494, 'g': 37, 'B': 2537, 'ratioB': 2.698936170212766, 'rankB': 935, 'target': 939} P False
+{'t': 3533, 'g': 76, 'B': 2552, 'ratioB': 2.7148936170212767, 'rankB': 938, 'target': 939} P False
+{'t': 3539, 'g': 82, 'B': 2554, 'ratioB': 2.717021276595745, 'rankB': 932, 'target': 939} P False
+{'t': 3584, 'g': 127, 'B': 2573, 'ratioB': 2.7372340425531916, 'rankB': 935, 'target': 939} P False
+{'t': 3599, 'g': 142, 'B': 2580, 'ratioB': 2.74468085106383, 'rankB': 937, 'target': 939} P False
+{'t': 3629, 'g': 172, 'B': 2590, 'ratioB': 2.75531914893617, 'rankB': 936, 'target': 939} P False
+{'t': 3638, 'g': 181, 'B': 2595, 'ratioB': 2.7606382978723403, 'rankB': 937, 'target': 939} P False
+{'t': 3644, 'g': 187, 'B': 2597, 'ratioB': 2.7627659574468084, 'rankB': 935, 'target': 939} P False
+{'t': 3659, 'g': 202, 'B': 2605, 'ratioB': 2.771276595744681, 'rankB': 935, 'target': 939} P False
+{'t': 3704, 'g': 247, 'B': 2623, 'ratioB': 2.7904255319148934, 'rankB': 938, 'target': 939} P False
+{'t': 3734, 'g': 277, 'B': 2634, 'ratioB': 2.802127659574468, 'rankB': 936, 'target': 939} P False
+{'t': 3743, 'g': 286, 'B': 2639, 'ratioB': 2.807446808510638, 'rankB': 938, 'target': 939} P False
+{'t': 3749, 'g': 292, 'B': 2640, 'ratioB': 2.8085106382978724, 'rankB': 935, 'target': 939} P False
+max ratioB among these failures 2.8085106382978724 at t 3749
+trailing16 gap sum 33 last16 max 3

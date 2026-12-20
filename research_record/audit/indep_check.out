@@ -1,0 +1,28 @@
+m= 9 |S|= 8 D= 10 rank=  7 nullity=1 cert_entries= 7 certOK=True 
+m=10 |S|= 9 D= 13 rank=  8 nullity=1 cert_entries= 8 certOK=True 
+m=11 |S|=10 D= 14 rank=  9 nullity=1 cert_entries= 9 certOK=True 
+m=12 |S|=11 D= 17 rank= 10 nullity=1 cert_entries=10 certOK=True 
+m=13 |S|=12 D= 19 rank= 11 nullity=1 cert_entries=11 certOK=True 
+m=14 |S|=13 D= 20 rank= 12 nullity=1 cert_entries=12 certOK=True 
+m=15 |S|=14 D= 22 rank= 13 nullity=1 cert_entries=13 certOK=True 
+m=16 |S|=15 D= 25 rank= 14 nullity=1 cert_entries=14 certOK=True 
+m=17 |S|=16 D= 28 rank= 15 nullity=1 cert_entries=15 certOK=True 
+m=18 |S|=17 D= 29 rank= 16 nullity=1 cert_entries=16 certOK=True 
+m=19 |S|=18 D= 32 rank= 17 nullity=1 cert_entries=17 certOK=True 
+m=20 |S|=19 D= 34 rank= 18 nullity=1 cert_entries=18 certOK=True 
+m=21 |S|=20 D= 35 rank= 19 nullity=1 cert_entries=19 certOK=True 
+m=22 |S|=21 D= 38 rank= 20 nullity=1 cert_entries=20 certOK=True 
+m=23 |S|=22 D= 40 rank= 21 nullity=1 cert_entries=21 certOK=True 
+m=24 |S|=23 D= 43 rank= 22 nullity=1 cert_entries=22 certOK=True 
+m=25 |S|=24 D= 47 rank= 23 nullity=1 cert_entries=23 certOK=True 
+m=26 |S|=25 D= 49 rank= 24 nullity=1 cert_entries=24 certOK=True 
+m=27 |S|=26 D= 50 rank= 25 nullity=1 cert_entries=25 certOK=True 
+m=28 |S|=27 D= 52 rank= 26 nullity=1 cert_entries=26 certOK=True 
+m=29 |S|=28 D= 53 rank= 27 nullity=1 cert_entries=27 certOK=True 
+rq = {3: 0, 5: 1, 7: 2, 11: 4}
+Allowed(0,1,2,4) = [True, True, True, True]
+forbidden in 0..30 = [3, 6, 9, 11, 12, 15, 16, 18, 21, 23, 24, 26, 27, 30]
+S30 = [0, 1, 2, 4, 5, 7, 8, 10, 13, 14, 17, 19, 20, 22, 25, 28, 29, 32, 34, 35, 38, 40, 43, 47, 49, 50, 52, 53, 55]
+all S30 allowed: True  len 29
+S30 prime-complete: True
+ALL_OK = True

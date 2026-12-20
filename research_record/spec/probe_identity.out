@@ -1,0 +1,3 @@
+full-L identity random test: 0 mismatches
+W_N cap P_D identity random test: 0 mismatches
+subspace equality W_N cap P_D = {A0 G: G symmetric, deg G<=h}: ok

@@ -1,0 +1,5 @@
+t=8002 n=3329 D=8000 rank=3328 tested=1 fails=0 elapsed=1.0
+t=8102 n=3370 D=8099 rank=3369 tested=42 fails=0 elapsed=41.8
+t=8104 n=3371 D=8102 rank=3370 tested=43 fails=0 elapsed=42.9
+t=8200 n=3411 D=8198 rank=3410 tested=83 fails=0 elapsed=86.0
+ADMISSIBLE DENSE SCAN DONE tested=83 fails=0 time=86.0

@@ -1,0 +1,77 @@
+C:\Users\German\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\sympy\polys\polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+T=   3 phi=   2 free=  2 groups=  1 possible_weight_parity=[1]  deg2:[1]
+T=   5 phi=   4 free=  4 groups=  1 possible_weight_parity=[1]  deg4:[1]
+T=   7 phi=   6 free=  6 groups=  1 possible_weight_parity=[1]  deg3:[1]
+T=   9 phi=   6 free=  6 groups=  1 possible_weight_parity=[]  deg6:None
+T=  11 phi=  10 free= 10 groups=  1 possible_weight_parity=[1]  deg10:[1]
+T=  13 phi=  12 free= 12 groups=  1 possible_weight_parity=[1]  deg12:[1]
+T=  15 phi=   8 free=  8 groups=  1 possible_weight_parity=[0]  deg4:[0]
+T=  17 phi=  16 free= 16 groups=  2 possible_weight_parity=[0, 1]  deg8:[0, 1] deg8:[0, 1]
+T=  19 phi=  18 free= 18 groups=  1 possible_weight_parity=[1]  deg18:[1]
+T=  21 phi=  12 free= 12 groups=  1 possible_weight_parity=[0]  deg6:[0]
+T=  23 phi=  22 free= 22 groups=  1 possible_weight_parity=[1]  deg11:[1]
+T=  25 phi=  20 free= 20 groups=  1 possible_weight_parity=[]  deg20:None
+T=  27 phi=  18 free= 18 groups=  1 possible_weight_parity=[]  deg18:None
+T=  29 phi=  28 free= 28 groups=  1 possible_weight_parity=[1]  deg28:[1]
+T=  31 phi=  30 free= 30 groups=  3 possible_weight_parity=[0, 1]  deg5:[0, 1] deg5:[0, 1] deg5:[0, 1]
+T=  33 phi=  20 free= 20 groups=  2 possible_weight_parity=[0, 1]  deg10:[0, 1] deg10:[0, 1]
+T=  35 phi=  24 free= 24 groups=  1 possible_weight_parity=[0]  deg12:[0]
+T=  37 phi=  36 free= 36 groups=  1 possible_weight_parity=[1]  deg36:[1]
+T=  39 phi=  24 free= 24 groups=  1 possible_weight_parity=[0]  deg12:[0]
+T=  41 phi=  40 free= 40 groups=  2 possible_weight_parity=[0, 1]  deg20:[0, 1] deg20:[0, 1]
+T=  43 phi=  42 free= 42 groups=  3 possible_weight_parity=[0, 1]  deg14:[0, 1] deg14:[0, 1] deg14:[0, 1]
+T=  45 phi=  24 free= 24 groups=  1 possible_weight_parity=[]  deg12:None
+T=  47 phi=  46 free= 46 groups=  1 possible_weight_parity=[1]  deg23:[1]
+T=  49 phi=  42 free= 42 groups=  1 possible_weight_parity=[]  deg21:None
+T=  51 phi=  32 free= 32 groups=  2 possible_weight_parity=[0, 1]  deg8:[0, 1] deg8:[0, 1]
+T=  53 phi=  52 free= 52 groups=  1 possible_weight_parity=[1]  deg52:[1]
+T=  55 phi=  40 free= 40 groups=  1 possible_weight_parity=[0]  deg20:[0]
+T=  57 phi=  36 free= 36 groups=  2 possible_weight_parity=[0, 1]  deg18:[0, 1] deg18:[0, 1]
+T=  59 phi=  58 free= 58 groups=  1 possible_weight_parity=[1]  deg58:[1]
+T=  61 phi=  60 free= 60 groups=  1 possible_weight_parity=[1]  deg60:[1]
+T=  63 phi=  36 free= 36 groups=  3 possible_weight_parity=[0, 1]  deg6:[0, 1] deg6:[0, 1] deg6:[0, 1]
+T=  65 phi=  48 free= 48 groups=  4 possible_weight_parity=[0, 1]  deg12:[0, 1] deg12:[0, 1] deg12:[0, 1] deg12:[0, 1]
+T=  67 phi=  66 free= 66 groups=  1 possible_weight_parity=[1]  deg66:[1]
+T=  69 phi=  44 free= 44 groups=  1 possible_weight_parity=[0]  deg22:[0]
+T=  71 phi=  70 free= 70 groups=  1 possible_weight_parity=[1]  deg35:[1]
+T=  73 phi=  72 free= 72 groups=  4 possible_weight_parity=[0, 1]  deg9:[0, 1] deg9:[0, 1] deg9:[0, 1] deg9:[0, 1]
+T=  75 phi=  40 free= 40 groups=  1 possible_weight_parity=[]  deg20:None
+T=  77 phi=  60 free= 60 groups=  1 possible_weight_parity=[0]  deg30:[0]
+T=  79 phi=  78 free= 78 groups=  1 possible_weight_parity=[1]  deg39:[1]
+T=  81 phi=  54 free= 54 groups=  1 possible_weight_parity=[]  deg54:None
+T=  83 phi=  82 free= 82 groups=  1 possible_weight_parity=[1]  deg82:[1]
+T=  85 phi=  64 free= 64 groups=  4 possible_weight_parity=[0, 1]  deg8:[0, 1] deg8:[0, 1] deg8:[0, 1] deg8:[0, 1]
+T=  87 phi=  56 free= 56 groups=  1 possible_weight_parity=[0]  deg28:[0]
+T=  89 phi=  88 free= 88 groups=  4 possible_weight_parity=[0, 1]  deg11:[0, 1] deg11:[0, 1] deg11:[0, 1] deg11:[0, 1]
+T=  91 phi=  72 free= 72 groups=  3 possible_weight_parity=[0, 1]  deg12:[0, 1] deg12:[0, 1] deg12:[0, 1]
+T=  93 phi=  60 free= 60 groups=  3 possible_weight_parity=[0, 1]  deg10:[0, 1] deg10:[0, 1] deg10:[0, 1]
+T=  95 phi=  72 free= 72 groups=  1 possible_weight_parity=[0]  deg36:[0]
+T=  97 phi=  96 free= 96 groups=  2 possible_weight_parity=[0, 1]  deg48:[0, 1] deg48:[0, 1]
+T=  99 phi=  60 free= 60 groups=  2 possible_weight_parity=[]  deg30:None deg30:None
+T= 101 phi= 100 free=100 groups=  1 possible_weight_parity=[1]  deg100:[1]
+T= 103 phi= 102 free=102 groups=  1 possible_weight_parity=[1]  deg51:[1]
+T= 105 phi=  48 free= 48 groups=  2 possible_weight_parity=[0, 1]  deg12:[0, 1] deg12:[0, 1]
+T= 107 phi= 106 free=106 groups=  1 possible_weight_parity=[1]  deg106:[1]
+T= 109 phi= 108 free=108 groups=  3 possible_weight_parity=[0, 1]  deg36:[0, 1] deg36:[0, 1] deg36:[0, 1]
+T= 111 phi=  72 free= 72 groups=  1 possible_weight_parity=[0]  deg36:[0]
+T= 113 phi= 112 free=112 groups=  4 possible_weight_parity=[0, 1]  deg28:[0, 1] deg28:[0, 1] deg28:[0, 1] deg28:[0, 1]
+T= 115 phi=  88 free= 88 groups=  1 possible_weight_parity=[0]  deg44:[0]
+T= 117 phi=  72 free= 72 groups=  3 possible_weight_parity=[0, 1]  deg12:[0, 1] deg12:[0, 1] deg12:[0, 1]
+T= 119 phi=  96 free= 96 groups=  2 possible_weight_parity=[0, 1]  deg24:[0, 1] deg24:[0, 1]
+T= 121 phi= 110 free=110 groups=  1 possible_weight_parity=[]  deg110:None
+T= 123 phi=  80 free= 80 groups=  2 possible_weight_parity=[0, 1]  deg20:[0, 1] deg20:[0, 1]
+T= 125 phi= 100 free=100 groups=  1 possible_weight_parity=[]  deg100:None
+T= 127 phi= 126 free=126 groups=  9 possible_weight_parity=[0, 1]  deg7:[0, 1] deg7:[0, 1] deg7:[0, 1] deg7:[0, 1] deg7:[0, 1] deg7:[0, 1]
+T= 129 phi=  84 free= 84 groups=  6 possible_weight_parity=[0, 1]  deg14:[0, 1] deg14:[0, 1] deg14:[0, 1] deg14:[0, 1] deg14:[0, 1] deg14:[0, 1]

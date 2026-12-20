@@ -1,0 +1,35 @@
+hi count 362
+p_last 350377
+0 189 13 t 0.1
+C:\Users\German\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\sympy\polys\polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+20 2015 12 t 0.2
+40 3890 14 t 0.7
+60 5106 12 t 1.7
+80 6582 14 t 2.9
+100 8387 12 t 4.8
+120 10354 12 t 7.8
+140 11986 12 t 11.8
+160 13087 12 t 16.7
+180 15075 15 t 22.8
+200 17128 16 t 31.1
+220 18866 28 t 42.1
+240 20757 12 t 54.9
+260 22151 12 t 70.2
+280 23416 12 t 87.8
+300 25428 12 t 109.0
+320 26829 16 t 132.1
+340 28554 18 t 159.3
+360 29942 16 t 191.5
+done 193.2

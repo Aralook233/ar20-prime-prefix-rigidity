@@ -1,0 +1,5 @@
+t range 3000 4500 count 335
+done 100 / 335 last 3430 elapsed 154.2
+done 200 / 335 last 3875 elapsed 378.0
+done 300 / 335 last 4345 elapsed 744.0
+TOTAL 335 bad 0

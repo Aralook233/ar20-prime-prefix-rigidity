@@ -1,0 +1,4 @@
+primes ready: 23509 bound 268288 last 189251
+chunks=1 preexisting=0 threads=1
+chunk 17001-17100 done=1/1 maxh=14 maxd=8 fails=0 cands=882 rows=263 maxrows=17 chunksec=11.14 wallsec=11.2 t=14:31:19
+ALL DONE wallsec=11.2

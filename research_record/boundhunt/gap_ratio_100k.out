@@ -1,0 +1,6 @@
+best trailing16 sum over m=30..100000: (39, 31)
+first m>=30 with sum<39: None
+min ratioB over 168..100000: (1.988235294117647, 171)
+last m with ratioB<=2: 186
+trailing16 sum at m=30: 40
+D_30 55 D_100000 649853 g_100000 6

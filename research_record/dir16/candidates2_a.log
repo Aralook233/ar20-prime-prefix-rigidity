@@ -1,0 +1,25 @@
+h=20 N=56 m=10 z=28
+   loop-union (11): [11, 15, 16, 21, 23, 26, 30, 41, 44, 48, 56]
+   coloop-union (1): [31]
+   robust (16): [3, 6, 9, 12, 18, 24, 27, 33, 36, 37, 39, 42, 45, 46, 51, 54]; C(rob,m)=8008
+   common-basis: {'h': 20, 'N': 56, 'robust': [3, 6, 9, 12, 18, 24, 27, 33, 36, 37, 39, 42, 45, 46, 51, 54], 'total': 8008, 'exhausted': True, 'found': None, 'common_basis_count': 0, 'elapsed': 0.03}
+h=22 N=56 m=11 z=28
+   loop-union (10): [12, 15, 16, 21, 23, 30, 33, 44, 54, 56]
+   coloop-union (1): [31]
+   robust (17): [3, 6, 9, 11, 18, 24, 26, 27, 36, 37, 39, 41, 42, 45, 46, 48, 51]; C(rob,m)=12376
+   common-basis: {'h': 22, 'N': 56, 'robust': [3, 6, 9, 11, 18, 24, 26, 27, 36, 37, 39, 41, 42, 45, 46, 48, 51], 'total': 12376, 'exhausted': True, 'found': None, 'common_basis_count': 0, 'elapsed': 0.08}
+h=24 N=56 m=12 z=28
+   loop-union (7): [16, 21, 23, 30, 33, 44, 56]
+   coloop-union (2): [31, 37]
+   robust (19): [3, 6, 9, 11, 12, 15, 18, 24, 26, 27, 36, 39, 41, 42, 45, 46, 48, 51, 54]; C(rob,m)=50388
+   common-basis: {'h': 24, 'N': 56, 'robust': [3, 6, 9, 11, 12, 15, 18, 24, 26, 27, 36, 39, 41, 42, 45, 46, 48, 51, 54], 'total': 50388, 'exhausted': True, 'found': None, 'common_basis_count': 0, 'elapsed': 0.25}
+h=26 N=56 m=13 z=28
+   loop-union (10): [15, 18, 21, 23, 30, 31, 33, 44, 54, 56]
+   coloop-union (7): [24, 26, 31, 33, 37, 44, 46]
+   robust (14): [3, 6, 9, 11, 12, 16, 27, 36, 39, 41, 42, 45, 48, 51]; C(rob,m)=14
+   common-basis: {'h': 26, 'N': 56, 'robust': [3, 6, 9, 11, 12, 16, 27, 36, 39, 41, 42, 45, 48, 51], 'total': 14, 'exhausted': True, 'found': None, 'common_basis_count': 0, 'elapsed': 0.0}
+h=28 N=56 m=14 z=28
+   loop-union (14): [15, 16, 18, 21, 23, 24, 30, 31, 33, 41, 42, 44, 54, 56]
+   coloop-union (15): [3, 15, 16, 18, 24, 26, 31, 33, 37, 41, 42, 44, 45, 46, 56]
+   robust (9): [6, 9, 11, 12, 27, 36, 39, 48, 51]; C(rob,m)=0
+   common-basis: {'h': 28, 'N': 56, 'robust': [6, 9, 11, 12, 27, 36, 39, 48, 51], 'total': 0, 'exhausted': False, 'found': None, 'elapsed': 0.0}

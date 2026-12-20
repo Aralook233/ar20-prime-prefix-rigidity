@@ -1,0 +1,16 @@
+--- Rigid m=4: P_{m-1} on base S_{m-1} with t=D_m
+OBJECT Rigid-failure m=4, base S_3, t=D_4
+  S [0, 1]
+  n 2 D 1 t 2 g 1 |B| 0 rankB 0 n-1 1 P False rankAll 1 Rigid True nullityB 2 norm_nonconst 1
+  counts over 1 normalized witnesses: w1==0: 1 tight(T=t-W): 1 supp⊆U: 1 tail-zero: 1 both: 1
+  min-weight normalized witness: W [1] wt 1
+    T [1] |T| 1 t-W [1] T==t-W True T<=E True
+    W⊆[t-D,D]: True  W∩[0,t-D-1]: []
+--- Rigid m=8: P_{m-1} on base S_{m-1} with t=D_m
+OBJECT Rigid-failure m=8, base S_7, t=D_8
+  S [0, 1, 2, 4, 5, 7]
+  n 6 D 7 t 8 g 1 |B| 2 rankB 2 n-1 5 P False rankAll 5 Rigid True nullityB 4 norm_nonconst 7
+  counts over 7 normalized witnesses: w1==0: 0 tight(T=t-W): 1 supp⊆U: 7 tail-zero: 7 both: 7
+  min-weight normalized witness: W [1] wt 1
+    T [3, 4, 6] |T| 3 t-W [7] T==t-W False T<=E True
+    W⊆[t-D,D]: True  W∩[0,t-D-1]: []

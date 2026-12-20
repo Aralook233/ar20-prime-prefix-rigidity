@@ -1,0 +1,5 @@
+t 88 |B| 39 |C| 1
+  |R| 0 passing sets 2 monotonicity failures 0 example None
+  |R| 1 passing sets 78 monotonicity failures 0 example None
+  |R| 2 passing sets 1482 monotonicity failures 0 example None
+  |R| 3 passing sets 18278 monotonicity failures 0 example None

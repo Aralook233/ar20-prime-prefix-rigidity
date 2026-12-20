@@ -1,0 +1,6 @@
+audit S n,D 861 2309 rank/n-1 at t=2330 (859, 860)
+true prime exponents in (D,t) [2317, 2318, 2320, 2323, 2324, 2327] ; target in list 2330
+audit S at immediate-next target 2317 (860, 860)
+audit S + first skipped true point, at t=2330 (861, 861)
+audit S + all skipped true points below t, at t=2330 (866, 866)
+all Allowed exponents <t (dense endpoint A_t): n,D 972 2329 rank/n-1 at t (971, 971)

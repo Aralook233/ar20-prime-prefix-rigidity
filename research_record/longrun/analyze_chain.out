@@ -1,0 +1,15 @@
+start_size 29 D30 55
+adds 832 first [62, 64, 67, 68, 73, 74, 77, 80, 82, 83, 85, 88] last [2297, 2299, 2300, 2302, 2309]
+composite extras 238 first [83, 122, 160, 179, 187, 194, 200, 239, 245, 262, 263, 343, 347, 350, 355, 364, 382, 398, 407, 419]
+first nonprime-exponent addition (10, 83)
+prime-exponent additions 594 composite extras 238
+W0 subset target True W0 first six in S30 [47, 49, 50, 52, 53, 55]
+W0 all prime exponents? False
+fixed witness restricted: stages checked 832 all witnesses P-true? True
+min/max number of outside-E defects along chain 4 786
+final T subset E? True T weight 8 E weight 848
+final T [43, 48, 52, 57, 2248, 2253, 2257, 2262]
+final t-W0 [70, 72, 73, 75, 76, 78, 2275, 2277, 2278, 2280, 2281, 2283]
+tight? False
+outside counts first20 [13, 16, 17, 11, 17, 16, 16, 14, 16, 11, 15, 16, 9, 13, 13, 12, 11, 9, 13, 19]
+outside counts last20 [26, 23, 25, 26, 15, 26, 23, 19, 16, 13, 17, 10, 17, 16, 9, 13, 13, 12, 9, 4]

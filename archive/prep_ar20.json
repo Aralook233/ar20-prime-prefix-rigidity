@@ -1,0 +1,33 @@
+{
+  "gap": {
+    "id": "L-triangle-log-saving-ar20",
+    "module": "Conjectures.TriangleLogSaving.Ar20",
+    "file": "lean/Conjectures/TriangleLogSaving/Ar20.lean",
+    "statement": "open scoped Classical in\n∀ m : ℕ, 9 ≤ m →\n let S := (Finset.Ico 1 m).image (Nat.nth Nat.Prime)\n ∀ V ∈ S.powerset, (∀ k : ℕ, 0 < k →\n  Even ((S.filter fun p => p+k ∈ S ∧ ¬ (p ∈ V ↔ p+k ∈ V)).card)) →\n V = ∅ ∨ V = S",
+    "plain_statement": {
+      "zh": "以下固定 p_0=2<p_1=3<… 为全体素数。对偶数 n≥2，令 Q_n={q: n/2<q<n，q 与 n−q 都是奇素数}，m=|Q_n|>0。定义 m×m 的 0–1 矩阵 A_n：行由 Q_n 标号，列由 p_0,…,p_{m−1} 标号，A_n(q,j)=0 当且仅当存在整数 x 使 x^2≡p_j (mod q)，否则为 1。全文在 F_2 上运算。令 K_n={V⊆{0,…,m−1}: 对一切 q∈Q_n，Σ_{j∈V}A_n(q,j)=0}，L_n={U⊆Q_n: 对一切 0≤j<m，Σ_{q∈U}A_n(q,j)=0}，分别称为右核和左核（把子集看作 0–1 向量）。令 R_n={q∈Q_n: n−q>p_{m−1}}。对 F⊆R_n，把 A_n 中属于 F 的每一行 q 换成以 n−q 为模数、按同一平方特征规则得到的行，其余行不变，记所得矩阵为 A_n^F；若 A_n^F 满秩（右核平凡），称 F 可修复。以下 n≤X 均只计 m>0 的偶数 n。\n\n对每个 m≥9，令 S={p_1,p_2,…,p_{m−1}}（即从 3 到第 m 个素数的 m−1 个奇素数）。证明或反驳：对任意 V⊆S，若对每个整数 k>0，集合 {p∈S: p+k∈S 且 (p∈V)≠(p+k∈V)} 的基数都是偶数，则 V=∅ 或 V=S。\n\n原矩阵出自布衣《素数矩阵的可逆比例》研究笔记 5 §1。关联母题 PR00：https://www.goldbach.tech/api/v1/tasks/L-triangle-log-saving-pr00 。",
+      "en": "Write p_0=2<p_1=3<… for the primes. For an even n≥2 let Q_n={q: n/2<q<n, q and n−q are both odd primes} and m=|Q_n|>0. Let A_n be the m×m 0–1 matrix with rows indexed by Q_n and columns by p_0,…,p_{m−1}, where A_n(q,j)=0 exactly when p_j is a square modulo q (that is, x^2≡p_j (mod q) for some integer x), and 1 otherwise. All arithmetic below is over F_2. Put K_n={V⊆{0,…,m−1}: Σ_{j∈V}A_n(q,j)=0 for all q∈Q_n} and L_n={U⊆Q_n: Σ_{q∈U}A_n(q,j)=0 for all 0≤j<m}, the right and left kernels (subsets are viewed as 0–1 vectors). Let R_n={q∈Q_n: n−q>p_{m−1}}. For F⊆R_n let A_n^F be obtained by replacing, for each q∈F, the row q by the row given by the same quadratic-character rule with modulus n−q and leaving the other rows unchanged; call F repairable if A_n^F is nonsingular (has trivial right kernel). Below, n always ranges over even n≤X with m>0.\n\nFor every m≥9 let S={p_1,p_2,…,p_{m−1}}, the m−1 odd primes from 3 through the m-th prime. Prove or refute: for every V⊆S, if for every integer k>0 the cardinality of {p∈S: p+k∈S and (p∈V)≠(p+k∈V)} is even, then V=∅ or V=S.\n\nThe matrix comes from 布衣 (Buyi), “素数矩阵的可逆比例”, Research Note 5 §1. Related parent task PR00: https://www.goldbach.tech/api/v1/tasks/L-triangle-log-saving-pr00 ."
+    },
+    "brief": {
+      "zh": "【AR20】前 m−1 个奇素数的全差分偶性刚性",
+      "en": "AR20 · Difference-parity rigidity on the first m−1 odd primes"
+    },
+    "source": "布衣《素数矩阵的可逆比例》研究笔记 5 §1；研究台 mbr/repair60 换端修复实验（2026-12-17）",
+    "program": "",
+    "track": "multiplicative-phase",
+    "parallel": true,
+    "assumptions": [],
+    "depends_on": [],
+    "imports": [],
+    "role": "target",
+    "depth": 0,
+    "dynamic": true,
+    "points_base": 10,
+    "reductions": false,
+    "reductions_live": 0,
+    "cuts": [],
+    "cut_reason": "cuts_closed",
+    "takes_cuts": false
+  },
+  "template": "import Mathlib\n\ntheorem Conjectures.TriangleLogSaving.Ar20 : (open scoped Classical in\n∀ m : ℕ, 9 ≤ m →\n let S := (Finset.Ico 1 m).image (Nat.nth Nat.Prime)\n ∀ V ∈ S.powerset, (∀ k : ℕ, 0 < k →\n  Even ((S.filter fun p => p+k ∈ S ∧ ¬ (p ∈ V ↔ p+k ∈ V)).card)) →\n V = ∅ ∨ V = S) := by\n  sorry\n"
+}

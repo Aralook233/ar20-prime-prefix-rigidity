@@ -1,0 +1,33 @@
+=== h=26 N=56 m=13 z=28 Hcount=8192
+  first_m    size=13 spans 2346/8192
+  last_m     size=13 spans 2519/8192
+  mod3       size=18 spans 7979/8192
+  mod3_excl  size=10 spans 0/8192
+  Q11        size=28 spans 8192/8192  <-- UNIFORM
+  Q7         size=28 spans 8192/8192  <-- UNIFORM
+  n<=h       size=12 spans 0/8192
+  n>h        size=16 spans 7253/8192
+  even_n     size=14 spans 4699/8192
+  odd_n      size=14 spans 4764/8192
+=== h=28 N=56 m=14 z=28 Hcount=16384
+  first_m    size=14 spans 4657/16384
+  last_m     size=14 spans 4860/16384
+  mod3       size=18 spans 15599/16384
+  mod3_excl  size=10 spans 0/16384
+  Q11        size=28 spans 16384/16384  <-- UNIFORM
+  Q7         size=28 spans 16384/16384  <-- UNIFORM
+  n<=h       size=13 spans 0/16384
+  n>h        size=15 spans 9554/16384
+  even_n     size=14 spans 4666/16384
+  odd_n      size=14 spans 4755/16384
+=== h=30 N=60 m=15 z=32 Hcount=32768
+  first_m    size=15 spans 9348/32768
+  last_m     size=15 spans 9494/32768
+  mod3       size=20 spans 32008/32768
+  mod3_excl  size=12 spans 0/32768
+  Q11        size=32 spans 32768/32768  <-- UNIFORM
+  Q7         size=31 spans 32768/32768  <-- UNIFORM
+  n<=h       size=14 spans 0/32768
+  n>h        size=18 spans 28458/32768
+  even_n     size=16 spans 18856/32768
+  odd_n      size=16 spans 19118/32768

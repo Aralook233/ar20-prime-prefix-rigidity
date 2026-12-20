@@ -1,0 +1,17 @@
+=== actual prefixes m=30..200 with g=1 ===
+count 37 of 171
+[32, 36, 38, 40, 44, 52, 58, 66, 68, 76, 80, 84, 88, 94, 102, 104, 108, 114, 118, 120, 122, 124, 128, 130, 142, 150, 154, 158, 164, 166, 168, 172, 176, 190, 194, 196, 198]
+min over m of |E|-deg g (lower bound on dim of g-divisible admissible H space): (20, 30)
+
+=== weight-2 basis H_k=x^(D-k)+x^(D+k) with k in E and g|H_k ===
+m=30 D=55 deg g=4 |E|=24 count=11 first=[9, 12, 15, 24, 27, 30, 33, 42]
+m=34 D=68 deg g=6 |E|=29 count=3 first=[30, 45, 60]
+m=35 D=73 deg g=2 |E|=33 count=33 first=[1, 6, 7, 10, 12, 19, 21, 22]
+m=50 D=113 deg g=4 |E|=47 count=12 first=[5, 20, 30, 35, 60, 65, 75, 80]
+m=60 D=139 deg g=8 |E|=58 count=7 first=[30, 45, 60, 90, 105, 120, 135]
+
+=== m=32: g=1, every admissible H is in image of full operator L ===
+D 64 n 31 h 3 g 1 |E| 28
+E [3, 5, 12, 14, 15, 17, 18, 20, 24, 27, 29, 32, 33, 35, 38, 39, 42, 45, 47, 48, 50, 53, 54, 57, 59, 60, 62, 63]
+take k 3 H support [61, 67] g|H True
+(H is admissible by construction, H_D=0, symmetric.)

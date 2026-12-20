@@ -1,0 +1,47 @@
+{
+ "method": "dim(W cap V_template); W = component-constant functions (dim = #components). dim>1 (periodic/mod4) or dim>0 (reflection) means W contains a nonconstant template vector. Such a vector is never a full-row kernel vector for m>=9 (full rigidity).",
+ "GU": {
+  "dim_q_gt1_count": {
+   "2": 12,
+   "3": 18,
+   "4": 558,
+   "5": 645,
+   "6": 538,
+   "7": 1474,
+   "8": 1791,
+   "9": 1256,
+   "10": 1832,
+   "11": 1937,
+   "12": 1841,
+   "13": 1989,
+   "14": 1990,
+   "15": 1845,
+   "16": 1992
+  },
+  "dim_q_gt1_note": "q>=8 counts approach all m by dimension counting: dimW = n-|uniq|, dimV_q <= q, so intersection has dim >= q-|uniq|.",
+  "dim_refl2307_positive_count": 1654,
+  "dim_refl2307_max": 190
+ },
+ "HB": {
+  "dim_q_gt1_count": {
+   "2": 231,
+   "3": 1011,
+   "4": 1314,
+   "5": 1660,
+   "6": 1637,
+   "7": 1931,
+   "8": 1973,
+   "9": 1924,
+   "10": 1987,
+   "11": 1992,
+   "12": 1985,
+   "13": 1992,
+   "14": 1992,
+   "15": 1991,
+   "16": 1992
+  },
+  "dim_q_gt1_note": "q>=8 counts approach all m by dimension counting: dimW = n-|uniq|, dimV_q <= q, so intersection has dim >= q-|uniq|.",
+  "dim_refl2307_positive_count": 1655,
+  "dim_refl2307_max": 190
+ }
+}

@@ -1,0 +1,6800 @@
+{
+ "survivors": [
+  {
+   "feature": "pi_ratio",
+   "lo": 0.9666666666666667,
+   "hi": 0.998
+  },
+  {
+   "feature": "prime_exact",
+   "lo": 1,
+   "hi": 1
+  },
+  {
+   "feature": "prime_jaccard",
+   "lo": 1.0,
+   "hi": 1.0
+  }
+ ],
+ "log": [
+  {
+   "iter": 1,
+   "P_size": 101,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 131
+   }
+  },
+  {
+   "iter": 2,
+   "P_size": 102,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 132
+   }
+  },
+  {
+   "iter": 3,
+   "P_size": 103,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 133
+   }
+  },
+  {
+   "iter": 4,
+   "P_size": 104,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 134
+   }
+  },
+  {
+   "iter": 5,
+   "P_size": 105,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 135
+   }
+  },
+  {
+   "iter": 6,
+   "P_size": 106,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 136
+   }
+  },
+  {
+   "iter": 7,
+   "P_size": 107,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 137
+   }
+  },
+  {
+   "iter": 8,
+   "P_size": 108,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 138
+   }
+  },
+  {
+   "iter": 9,
+   "P_size": 109,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 139
+   }
+  },
+  {
+   "iter": 10,
+   "P_size": 110,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 140
+   }
+  },
+  {
+   "iter": 11,
+   "P_size": 111,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 141
+   }
+  },
+  {
+   "iter": 12,
+   "P_size": 112,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 142
+   }
+  },
+  {
+   "iter": 13,
+   "P_size": 113,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 143
+   }
+  },
+  {
+   "iter": 14,
+   "P_size": 114,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 144
+   }
+  },
+  {
+   "iter": 15,
+   "P_size": 115,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 145
+   }
+  },
+  {
+   "iter": 16,
+   "P_size": 116,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 146
+   }
+  },
+  {
+   "iter": 17,
+   "P_size": 117,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 147
+   }
+  },
+  {
+   "iter": 18,
+   "P_size": 118,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 148
+   }
+  },
+  {
+   "iter": 19,
+   "P_size": 119,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 149
+   }
+  },
+  {
+   "iter": 20,
+   "P_size": 120,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 150
+   }
+  },
+  {
+   "iter": 21,
+   "P_size": 121,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 151
+   }
+  },
+  {
+   "iter": 22,
+   "P_size": 122,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 152
+   }
+  },
+  {
+   "iter": 23,
+   "P_size": 123,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 153
+   }
+  },
+  {
+   "iter": 24,
+   "P_size": 124,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 154
+   }
+  },
+  {
+   "iter": 25,
+   "P_size": 125,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 155
+   }
+  },
+  {
+   "iter": 26,
+   "P_size": 126,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 156
+   }
+  },
+  {
+   "iter": 27,
+   "P_size": 127,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 157
+   }
+  },
+  {
+   "iter": 28,
+   "P_size": 128,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 158
+   }
+  },
+  {
+   "iter": 29,
+   "P_size": 129,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 159
+   }
+  },
+  {
+   "iter": 30,
+   "P_size": 130,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 160
+   }
+  },
+  {
+   "iter": 31,
+   "P_size": 131,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 161
+   }
+  },
+  {
+   "iter": 32,
+   "P_size": 132,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 162
+   }
+  },
+  {
+   "iter": 33,
+   "P_size": 133,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 163
+   }
+  },
+  {
+   "iter": 34,
+   "P_size": 134,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 164
+   }
+  },
+  {
+   "iter": 35,
+   "P_size": 135,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 165
+   }
+  },
+  {
+   "iter": 36,
+   "P_size": 136,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 166
+   }
+  },
+  {
+   "iter": 37,
+   "P_size": 137,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 167
+   }
+  },
+  {
+   "iter": 38,
+   "P_size": 138,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 168
+   }
+  },
+  {
+   "iter": 39,
+   "P_size": 139,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 169
+   }
+  },
+  {
+   "iter": 40,
+   "P_size": 140,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 170
+   }
+  },
+  {
+   "iter": 41,
+   "P_size": 141,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 171
+   }
+  },
+  {
+   "iter": 42,
+   "P_size": 142,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 172
+   }
+  },
+  {
+   "iter": 43,
+   "P_size": 143,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 173
+   }
+  },
+  {
+   "iter": 44,
+   "P_size": 144,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 174
+   }
+  },
+  {
+   "iter": 45,
+   "P_size": 145,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 175
+   }
+  },
+  {
+   "iter": 46,
+   "P_size": 146,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 176
+   }
+  },
+  {
+   "iter": 47,
+   "P_size": 147,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 177
+   }
+  },
+  {
+   "iter": 48,
+   "P_size": 148,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 178
+   }
+  },
+  {
+   "iter": 49,
+   "P_size": 149,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 179
+   }
+  },
+  {
+   "iter": 50,
+   "P_size": 150,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 180
+   }
+  },
+  {
+   "iter": 51,
+   "P_size": 151,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 181
+   }
+  },
+  {
+   "iter": 52,
+   "P_size": 152,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 182
+   }
+  },
+  {
+   "iter": 53,
+   "P_size": 153,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 183
+   }
+  },
+  {
+   "iter": 54,
+   "P_size": 154,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 184
+   }
+  },
+  {
+   "iter": 55,
+   "P_size": 155,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 185
+   }
+  },
+  {
+   "iter": 56,
+   "P_size": 156,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 186
+   }
+  },
+  {
+   "iter": 57,
+   "P_size": 157,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 187
+   }
+  },
+  {
+   "iter": 58,
+   "P_size": 158,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 188
+   }
+  },
+  {
+   "iter": 59,
+   "P_size": 159,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 189
+   }
+  },
+  {
+   "iter": 60,
+   "P_size": 160,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 190
+   }
+  },
+  {
+   "iter": 61,
+   "P_size": 161,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 191
+   }
+  },
+  {
+   "iter": 62,
+   "P_size": 162,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 192
+   }
+  },
+  {
+   "iter": 63,
+   "P_size": 163,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 193
+   }
+  },
+  {
+   "iter": 64,
+   "P_size": 164,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 194
+   }
+  },
+  {
+   "iter": 65,
+   "P_size": 165,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 195
+   }
+  },
+  {
+   "iter": 66,
+   "P_size": 166,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 196
+   }
+  },
+  {
+   "iter": 67,
+   "P_size": 167,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 197
+   }
+  },
+  {
+   "iter": 68,
+   "P_size": 168,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 198
+   }
+  },
+  {
+   "iter": 69,
+   "P_size": 169,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 199
+   }
+  },
+  {
+   "iter": 70,
+   "P_size": 170,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 200
+   }
+  },
+  {
+   "iter": 71,
+   "P_size": 171,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 201
+   }
+  },
+  {
+   "iter": 72,
+   "P_size": 172,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 202
+   }
+  },
+  {
+   "iter": 73,
+   "P_size": 173,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 203
+   }
+  },
+  {
+   "iter": 74,
+   "P_size": 174,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 204
+   }
+  },
+  {
+   "iter": 75,
+   "P_size": 175,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 205
+   }
+  },
+  {
+   "iter": 76,
+   "P_size": 176,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 206
+   }
+  },
+  {
+   "iter": 77,
+   "P_size": 177,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 207
+   }
+  },
+  {
+   "iter": 78,
+   "P_size": 178,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 208
+   }
+  },
+  {
+   "iter": 79,
+   "P_size": 179,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 209
+   }
+  },
+  {
+   "iter": 80,
+   "P_size": 180,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 210
+   }
+  },
+  {
+   "iter": 81,
+   "P_size": 181,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 211
+   }
+  },
+  {
+   "iter": 82,
+   "P_size": 182,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 212
+   }
+  },
+  {
+   "iter": 83,
+   "P_size": 183,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 213
+   }
+  },
+  {
+   "iter": 84,
+   "P_size": 184,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 214
+   }
+  },
+  {
+   "iter": 85,
+   "P_size": 185,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 215
+   }
+  },
+  {
+   "iter": 86,
+   "P_size": 186,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 216
+   }
+  },
+  {
+   "iter": 87,
+   "P_size": 187,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 217
+   }
+  },
+  {
+   "iter": 88,
+   "P_size": 188,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 218
+   }
+  },
+  {
+   "iter": 89,
+   "P_size": 189,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 219
+   }
+  },
+  {
+   "iter": 90,
+   "P_size": 190,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 220
+   }
+  },
+  {
+   "iter": 91,
+   "P_size": 191,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 221
+   }
+  },
+  {
+   "iter": 92,
+   "P_size": 192,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 222
+   }
+  },
+  {
+   "iter": 93,
+   "P_size": 193,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 223
+   }
+  },
+  {
+   "iter": 94,
+   "P_size": 194,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 224
+   }
+  },
+  {
+   "iter": 95,
+   "P_size": 195,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 225
+   }
+  },
+  {
+   "iter": 96,
+   "P_size": 196,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 226
+   }
+  },
+  {
+   "iter": 97,
+   "P_size": 197,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 227
+   }
+  },
+  {
+   "iter": 98,
+   "P_size": 198,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 228
+   }
+  },
+  {
+   "iter": 99,
+   "P_size": 199,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 229
+   }
+  },
+  {
+   "iter": 100,
+   "P_size": 200,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 230
+   }
+  },
+  {
+   "iter": 101,
+   "P_size": 201,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 231
+   }
+  },
+  {
+   "iter": 102,
+   "P_size": 202,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 232
+   }
+  },
+  {
+   "iter": 103,
+   "P_size": 203,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 233
+   }
+  },
+  {
+   "iter": 104,
+   "P_size": 204,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 234
+   }
+  },
+  {
+   "iter": 105,
+   "P_size": 205,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 235
+   }
+  },
+  {
+   "iter": 106,
+   "P_size": 206,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 236
+   }
+  },
+  {
+   "iter": 107,
+   "P_size": 207,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 237
+   }
+  },
+  {
+   "iter": 108,
+   "P_size": 208,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 238
+   }
+  },
+  {
+   "iter": 109,
+   "P_size": 209,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 239
+   }
+  },
+  {
+   "iter": 110,
+   "P_size": 210,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 240
+   }
+  },
+  {
+   "iter": 111,
+   "P_size": 211,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 241
+   }
+  },
+  {
+   "iter": 112,
+   "P_size": 212,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 242
+   }
+  },
+  {
+   "iter": 113,
+   "P_size": 213,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 243
+   }
+  },
+  {
+   "iter": 114,
+   "P_size": 214,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 244
+   }
+  },
+  {
+   "iter": 115,
+   "P_size": 215,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 245
+   }
+  },
+  {
+   "iter": 116,
+   "P_size": 216,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 246
+   }
+  },
+  {
+   "iter": 117,
+   "P_size": 217,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 247
+   }
+  },
+  {
+   "iter": 118,
+   "P_size": 218,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 248
+   }
+  },
+  {
+   "iter": 119,
+   "P_size": 219,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 249
+   }
+  },
+  {
+   "iter": 120,
+   "P_size": 220,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 250
+   }
+  },
+  {
+   "iter": 121,
+   "P_size": 221,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 251
+   }
+  },
+  {
+   "iter": 122,
+   "P_size": 222,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 252
+   }
+  },
+  {
+   "iter": 123,
+   "P_size": 223,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 253
+   }
+  },
+  {
+   "iter": 124,
+   "P_size": 224,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 254
+   }
+  },
+  {
+   "iter": 125,
+   "P_size": 225,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 255
+   }
+  },
+  {
+   "iter": 126,
+   "P_size": 226,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 256
+   }
+  },
+  {
+   "iter": 127,
+   "P_size": 227,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 257
+   }
+  },
+  {
+   "iter": 128,
+   "P_size": 228,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 258
+   }
+  },
+  {
+   "iter": 129,
+   "P_size": 229,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 259
+   }
+  },
+  {
+   "iter": 130,
+   "P_size": 230,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 260
+   }
+  },
+  {
+   "iter": 131,
+   "P_size": 231,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 261
+   }
+  },
+  {
+   "iter": 132,
+   "P_size": 232,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 262
+   }
+  },
+  {
+   "iter": 133,
+   "P_size": 233,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 263
+   }
+  },
+  {
+   "iter": 134,
+   "P_size": 234,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 264
+   }
+  },
+  {
+   "iter": 135,
+   "P_size": 235,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 265
+   }
+  },
+  {
+   "iter": 136,
+   "P_size": 236,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 266
+   }
+  },
+  {
+   "iter": 137,
+   "P_size": 237,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 267
+   }
+  },
+  {
+   "iter": 138,
+   "P_size": 238,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 268
+   }
+  },
+  {
+   "iter": 139,
+   "P_size": 239,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 269
+   }
+  },
+  {
+   "iter": 140,
+   "P_size": 240,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 270
+   }
+  },
+  {
+   "iter": 141,
+   "P_size": 241,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 271
+   }
+  },
+  {
+   "iter": 142,
+   "P_size": 242,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 272
+   }
+  },
+  {
+   "iter": 143,
+   "P_size": 243,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 273
+   }
+  },
+  {
+   "iter": 144,
+   "P_size": 244,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 274
+   }
+  },
+  {
+   "iter": 145,
+   "P_size": 245,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 275
+   }
+  },
+  {
+   "iter": 146,
+   "P_size": 246,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 276
+   }
+  },
+  {
+   "iter": 147,
+   "P_size": 247,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 277
+   }
+  },
+  {
+   "iter": 148,
+   "P_size": 248,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 278
+   }
+  },
+  {
+   "iter": 149,
+   "P_size": 249,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 279
+   }
+  },
+  {
+   "iter": 150,
+   "P_size": 250,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 280
+   }
+  },
+  {
+   "iter": 151,
+   "P_size": 251,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 281
+   }
+  },
+  {
+   "iter": 152,
+   "P_size": 252,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 282
+   }
+  },
+  {
+   "iter": 153,
+   "P_size": 253,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 283
+   }
+  },
+  {
+   "iter": 154,
+   "P_size": 254,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 284
+   }
+  },
+  {
+   "iter": 155,
+   "P_size": 255,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 285
+   }
+  },
+  {
+   "iter": 156,
+   "P_size": 256,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 286
+   }
+  },
+  {
+   "iter": 157,
+   "P_size": 257,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 287
+   }
+  },
+  {
+   "iter": 158,
+   "P_size": 258,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 288
+   }
+  },
+  {
+   "iter": 159,
+   "P_size": 259,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 289
+   }
+  },
+  {
+   "iter": 160,
+   "P_size": 260,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 290
+   }
+  },
+  {
+   "iter": 161,
+   "P_size": 261,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 291
+   }
+  },
+  {
+   "iter": 162,
+   "P_size": 262,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 292
+   }
+  },
+  {
+   "iter": 163,
+   "P_size": 263,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 293
+   }
+  },
+  {
+   "iter": 164,
+   "P_size": 264,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 294
+   }
+  },
+  {
+   "iter": 165,
+   "P_size": 265,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 295
+   }
+  },
+  {
+   "iter": 166,
+   "P_size": 266,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 296
+   }
+  },
+  {
+   "iter": 167,
+   "P_size": 267,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 297
+   }
+  },
+  {
+   "iter": 168,
+   "P_size": 268,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 298
+   }
+  },
+  {
+   "iter": 169,
+   "P_size": 269,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 299
+   }
+  },
+  {
+   "iter": 170,
+   "P_size": 270,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 300
+   }
+  },
+  {
+   "iter": 171,
+   "P_size": 271,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 301
+   }
+  },
+  {
+   "iter": 172,
+   "P_size": 272,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 302
+   }
+  },
+  {
+   "iter": 173,
+   "P_size": 273,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 303
+   }
+  },
+  {
+   "iter": 174,
+   "P_size": 274,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 304
+   }
+  },
+  {
+   "iter": 175,
+   "P_size": 275,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 305
+   }
+  },
+  {
+   "iter": 176,
+   "P_size": 276,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 306
+   }
+  },
+  {
+   "iter": 177,
+   "P_size": 277,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 307
+   }
+  },
+  {
+   "iter": 178,
+   "P_size": 278,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 308
+   }
+  },
+  {
+   "iter": 179,
+   "P_size": 279,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 309
+   }
+  },
+  {
+   "iter": 180,
+   "P_size": 280,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 310
+   }
+  },
+  {
+   "iter": 181,
+   "P_size": 281,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 311
+   }
+  },
+  {
+   "iter": 182,
+   "P_size": 282,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 312
+   }
+  },
+  {
+   "iter": 183,
+   "P_size": 283,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 313
+   }
+  },
+  {
+   "iter": 184,
+   "P_size": 284,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 314
+   }
+  },
+  {
+   "iter": 185,
+   "P_size": 285,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 315
+   }
+  },
+  {
+   "iter": 186,
+   "P_size": 286,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 316
+   }
+  },
+  {
+   "iter": 187,
+   "P_size": 287,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 317
+   }
+  },
+  {
+   "iter": 188,
+   "P_size": 288,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 318
+   }
+  },
+  {
+   "iter": 189,
+   "P_size": 289,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 319
+   }
+  },
+  {
+   "iter": 190,
+   "P_size": 290,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 320
+   }
+  },
+  {
+   "iter": 191,
+   "P_size": 291,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 321
+   }
+  },
+  {
+   "iter": 192,
+   "P_size": 292,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 322
+   }
+  },
+  {
+   "iter": 193,
+   "P_size": 293,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 323
+   }
+  },
+  {
+   "iter": 194,
+   "P_size": 294,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 324
+   }
+  },
+  {
+   "iter": 195,
+   "P_size": 295,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 325
+   }
+  },
+  {
+   "iter": 196,
+   "P_size": 296,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 326
+   }
+  },
+  {
+   "iter": 197,
+   "P_size": 297,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 327
+   }
+  },
+  {
+   "iter": 198,
+   "P_size": 298,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 328
+   }
+  },
+  {
+   "iter": 199,
+   "P_size": 299,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 329
+   }
+  },
+  {
+   "iter": 200,
+   "P_size": 300,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 330
+   }
+  },
+  {
+   "iter": 201,
+   "P_size": 301,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 331
+   }
+  },
+  {
+   "iter": 202,
+   "P_size": 302,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 332
+   }
+  },
+  {
+   "iter": 203,
+   "P_size": 303,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 333
+   }
+  },
+  {
+   "iter": 204,
+   "P_size": 304,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 334
+   }
+  },
+  {
+   "iter": 205,
+   "P_size": 305,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 335
+   }
+  },
+  {
+   "iter": 206,
+   "P_size": 306,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 336
+   }
+  },
+  {
+   "iter": 207,
+   "P_size": 307,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 337
+   }
+  },
+  {
+   "iter": 208,
+   "P_size": 308,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 338
+   }
+  },
+  {
+   "iter": 209,
+   "P_size": 309,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 339
+   }
+  },
+  {
+   "iter": 210,
+   "P_size": 310,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 340
+   }
+  },
+  {
+   "iter": 211,
+   "P_size": 311,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 341
+   }
+  },
+  {
+   "iter": 212,
+   "P_size": 312,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 342
+   }
+  },
+  {
+   "iter": 213,
+   "P_size": 313,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 343
+   }
+  },
+  {
+   "iter": 214,
+   "P_size": 314,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 344
+   }
+  },
+  {
+   "iter": 215,
+   "P_size": 315,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 345
+   }
+  },
+  {
+   "iter": 216,
+   "P_size": 316,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 346
+   }
+  },
+  {
+   "iter": 217,
+   "P_size": 317,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 347
+   }
+  },
+  {
+   "iter": 218,
+   "P_size": 318,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 348
+   }
+  },
+  {
+   "iter": 219,
+   "P_size": 319,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 349
+   }
+  },
+  {
+   "iter": 220,
+   "P_size": 320,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 350
+   }
+  },
+  {
+   "iter": 221,
+   "P_size": 321,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 351
+   }
+  },
+  {
+   "iter": 222,
+   "P_size": 322,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 352
+   }
+  },
+  {
+   "iter": 223,
+   "P_size": 323,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 353
+   }
+  },
+  {
+   "iter": 224,
+   "P_size": 324,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 354
+   }
+  },
+  {
+   "iter": 225,
+   "P_size": 325,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 355
+   }
+  },
+  {
+   "iter": 226,
+   "P_size": 326,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 356
+   }
+  },
+  {
+   "iter": 227,
+   "P_size": 327,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 357
+   }
+  },
+  {
+   "iter": 228,
+   "P_size": 328,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 358
+   }
+  },
+  {
+   "iter": 229,
+   "P_size": 329,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 359
+   }
+  },
+  {
+   "iter": 230,
+   "P_size": 330,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 360
+   }
+  },
+  {
+   "iter": 231,
+   "P_size": 331,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 361
+   }
+  },
+  {
+   "iter": 232,
+   "P_size": 332,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 362
+   }
+  },
+  {
+   "iter": 233,
+   "P_size": 333,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 363
+   }
+  },
+  {
+   "iter": 234,
+   "P_size": 334,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 364
+   }
+  },
+  {
+   "iter": 235,
+   "P_size": 335,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 365
+   }
+  },
+  {
+   "iter": 236,
+   "P_size": 336,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 366
+   }
+  },
+  {
+   "iter": 237,
+   "P_size": 337,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 367
+   }
+  },
+  {
+   "iter": 238,
+   "P_size": 338,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 368
+   }
+  },
+  {
+   "iter": 239,
+   "P_size": 339,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 369
+   }
+  },
+  {
+   "iter": 240,
+   "P_size": 340,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 370
+   }
+  },
+  {
+   "iter": 241,
+   "P_size": 341,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 371
+   }
+  },
+  {
+   "iter": 242,
+   "P_size": 342,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 372
+   }
+  },
+  {
+   "iter": 243,
+   "P_size": 343,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 373
+   }
+  },
+  {
+   "iter": 244,
+   "P_size": 344,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 374
+   }
+  },
+  {
+   "iter": 245,
+   "P_size": 345,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 375
+   }
+  },
+  {
+   "iter": 246,
+   "P_size": 346,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 376
+   }
+  },
+  {
+   "iter": 247,
+   "P_size": 347,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 377
+   }
+  },
+  {
+   "iter": 248,
+   "P_size": 348,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 378
+   }
+  },
+  {
+   "iter": 249,
+   "P_size": 349,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 379
+   }
+  },
+  {
+   "iter": 250,
+   "P_size": 350,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 380
+   }
+  },
+  {
+   "iter": 251,
+   "P_size": 351,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 381
+   }
+  },
+  {
+   "iter": 252,
+   "P_size": 352,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 382
+   }
+  },
+  {
+   "iter": 253,
+   "P_size": 353,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 383
+   }
+  },
+  {
+   "iter": 254,
+   "P_size": 354,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 384
+   }
+  },
+  {
+   "iter": 255,
+   "P_size": 355,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 385
+   }
+  },
+  {
+   "iter": 256,
+   "P_size": 356,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 386
+   }
+  },
+  {
+   "iter": 257,
+   "P_size": 357,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 387
+   }
+  },
+  {
+   "iter": 258,
+   "P_size": 358,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 388
+   }
+  },
+  {
+   "iter": 259,
+   "P_size": 359,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 389
+   }
+  },
+  {
+   "iter": 260,
+   "P_size": 360,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 390
+   }
+  },
+  {
+   "iter": 261,
+   "P_size": 361,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 391
+   }
+  },
+  {
+   "iter": 262,
+   "P_size": 362,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 392
+   }
+  },
+  {
+   "iter": 263,
+   "P_size": 363,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 393
+   }
+  },
+  {
+   "iter": 264,
+   "P_size": 364,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 394
+   }
+  },
+  {
+   "iter": 265,
+   "P_size": 365,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 395
+   }
+  },
+  {
+   "iter": 266,
+   "P_size": 366,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 396
+   }
+  },
+  {
+   "iter": 267,
+   "P_size": 367,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 397
+   }
+  },
+  {
+   "iter": 268,
+   "P_size": 368,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 398
+   }
+  },
+  {
+   "iter": 269,
+   "P_size": 369,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 399
+   }
+  },
+  {
+   "iter": 270,
+   "P_size": 370,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 400
+   }
+  },
+  {
+   "iter": 271,
+   "P_size": 371,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 401
+   }
+  },
+  {
+   "iter": 272,
+   "P_size": 372,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 402
+   }
+  },
+  {
+   "iter": 273,
+   "P_size": 373,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 403
+   }
+  },
+  {
+   "iter": 274,
+   "P_size": 374,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 404
+   }
+  },
+  {
+   "iter": 275,
+   "P_size": 375,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 405
+   }
+  },
+  {
+   "iter": 276,
+   "P_size": 376,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 406
+   }
+  },
+  {
+   "iter": 277,
+   "P_size": 377,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 407
+   }
+  },
+  {
+   "iter": 278,
+   "P_size": 378,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 408
+   }
+  },
+  {
+   "iter": 279,
+   "P_size": 379,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 409
+   }
+  },
+  {
+   "iter": 280,
+   "P_size": 380,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 410
+   }
+  },
+  {
+   "iter": 281,
+   "P_size": 381,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 411
+   }
+  },
+  {
+   "iter": 282,
+   "P_size": 382,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 412
+   }
+  },
+  {
+   "iter": 283,
+   "P_size": 383,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 413
+   }
+  },
+  {
+   "iter": 284,
+   "P_size": 384,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 414
+   }
+  },
+  {
+   "iter": 285,
+   "P_size": 385,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 415
+   }
+  },
+  {
+   "iter": 286,
+   "P_size": 386,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 416
+   }
+  },
+  {
+   "iter": 287,
+   "P_size": 387,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 417
+   }
+  },
+  {
+   "iter": 288,
+   "P_size": 388,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 418
+   }
+  },
+  {
+   "iter": 289,
+   "P_size": 389,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 419
+   }
+  },
+  {
+   "iter": 290,
+   "P_size": 390,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 420
+   }
+  },
+  {
+   "iter": 291,
+   "P_size": 391,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 421
+   }
+  },
+  {
+   "iter": 292,
+   "P_size": 392,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 422
+   }
+  },
+  {
+   "iter": 293,
+   "P_size": 393,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 423
+   }
+  },
+  {
+   "iter": 294,
+   "P_size": 394,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 424
+   }
+  },
+  {
+   "iter": 295,
+   "P_size": 395,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 425
+   }
+  },
+  {
+   "iter": 296,
+   "P_size": 396,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 426
+   }
+  },
+  {
+   "iter": 297,
+   "P_size": 397,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 427
+   }
+  },
+  {
+   "iter": 298,
+   "P_size": 398,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 428
+   }
+  },
+  {
+   "iter": 299,
+   "P_size": 399,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 429
+   }
+  },
+  {
+   "iter": 300,
+   "P_size": 400,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 430
+   }
+  },
+  {
+   "iter": 301,
+   "P_size": 401,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 431
+   }
+  },
+  {
+   "iter": 302,
+   "P_size": 402,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 432
+   }
+  },
+  {
+   "iter": 303,
+   "P_size": 403,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 433
+   }
+  },
+  {
+   "iter": 304,
+   "P_size": 404,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 434
+   }
+  },
+  {
+   "iter": 305,
+   "P_size": 405,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 435
+   }
+  },
+  {
+   "iter": 306,
+   "P_size": 406,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 436
+   }
+  },
+  {
+   "iter": 307,
+   "P_size": 407,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 437
+   }
+  },
+  {
+   "iter": 308,
+   "P_size": 408,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 438
+   }
+  },
+  {
+   "iter": 309,
+   "P_size": 409,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 439
+   }
+  },
+  {
+   "iter": 310,
+   "P_size": 410,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 440
+   }
+  },
+  {
+   "iter": 311,
+   "P_size": 411,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 441
+   }
+  },
+  {
+   "iter": 312,
+   "P_size": 412,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 442
+   }
+  },
+  {
+   "iter": 313,
+   "P_size": 413,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 443
+   }
+  },
+  {
+   "iter": 314,
+   "P_size": 414,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 444
+   }
+  },
+  {
+   "iter": 315,
+   "P_size": 415,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 445
+   }
+  },
+  {
+   "iter": 316,
+   "P_size": 416,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 446
+   }
+  },
+  {
+   "iter": 317,
+   "P_size": 417,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 447
+   }
+  },
+  {
+   "iter": 318,
+   "P_size": 418,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 448
+   }
+  },
+  {
+   "iter": 319,
+   "P_size": 419,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 449
+   }
+  },
+  {
+   "iter": 320,
+   "P_size": 420,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 450
+   }
+  },
+  {
+   "iter": 321,
+   "P_size": 421,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 451
+   }
+  },
+  {
+   "iter": 322,
+   "P_size": 422,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 452
+   }
+  },
+  {
+   "iter": 323,
+   "P_size": 423,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 453
+   }
+  },
+  {
+   "iter": 324,
+   "P_size": 424,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 454
+   }
+  },
+  {
+   "iter": 325,
+   "P_size": 425,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 455
+   }
+  },
+  {
+   "iter": 326,
+   "P_size": 426,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 456
+   }
+  },
+  {
+   "iter": 327,
+   "P_size": 427,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 457
+   }
+  },
+  {
+   "iter": 328,
+   "P_size": 428,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 458
+   }
+  },
+  {
+   "iter": 329,
+   "P_size": 429,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 459
+   }
+  },
+  {
+   "iter": 330,
+   "P_size": 430,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 460
+   }
+  },
+  {
+   "iter": 331,
+   "P_size": 431,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 461
+   }
+  },
+  {
+   "iter": 332,
+   "P_size": 432,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 462
+   }
+  },
+  {
+   "iter": 333,
+   "P_size": 433,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 463
+   }
+  },
+  {
+   "iter": 334,
+   "P_size": 434,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 464
+   }
+  },
+  {
+   "iter": 335,
+   "P_size": 435,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 465
+   }
+  },
+  {
+   "iter": 336,
+   "P_size": 436,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 466
+   }
+  },
+  {
+   "iter": 337,
+   "P_size": 437,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 467
+   }
+  },
+  {
+   "iter": 338,
+   "P_size": 438,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 468
+   }
+  },
+  {
+   "iter": 339,
+   "P_size": 439,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 469
+   }
+  },
+  {
+   "iter": 340,
+   "P_size": 440,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 470
+   }
+  },
+  {
+   "iter": 341,
+   "P_size": 441,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 471
+   }
+  },
+  {
+   "iter": 342,
+   "P_size": 442,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 472
+   }
+  },
+  {
+   "iter": 343,
+   "P_size": 443,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 473
+   }
+  },
+  {
+   "iter": 344,
+   "P_size": 444,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 474
+   }
+  },
+  {
+   "iter": 345,
+   "P_size": 445,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 475
+   }
+  },
+  {
+   "iter": 346,
+   "P_size": 446,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 476
+   }
+  },
+  {
+   "iter": 347,
+   "P_size": 447,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 477
+   }
+  },
+  {
+   "iter": 348,
+   "P_size": 448,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 478
+   }
+  },
+  {
+   "iter": 349,
+   "P_size": 449,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 479
+   }
+  },
+  {
+   "iter": 350,
+   "P_size": 450,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 480
+   }
+  },
+  {
+   "iter": 351,
+   "P_size": 451,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 481
+   }
+  },
+  {
+   "iter": 352,
+   "P_size": 452,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 482
+   }
+  },
+  {
+   "iter": 353,
+   "P_size": 453,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 483
+   }
+  },
+  {
+   "iter": 354,
+   "P_size": 454,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 484
+   }
+  },
+  {
+   "iter": 355,
+   "P_size": 455,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 485
+   }
+  },
+  {
+   "iter": 356,
+   "P_size": 456,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 486
+   }
+  },
+  {
+   "iter": 357,
+   "P_size": 457,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 487
+   }
+  },
+  {
+   "iter": 358,
+   "P_size": 458,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 488
+   }
+  },
+  {
+   "iter": 359,
+   "P_size": 459,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 489
+   }
+  },
+  {
+   "iter": 360,
+   "P_size": 460,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 490
+   }
+  },
+  {
+   "iter": 361,
+   "P_size": 461,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 491
+   }
+  },
+  {
+   "iter": 362,
+   "P_size": 462,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 492
+   }
+  },
+  {
+   "iter": 363,
+   "P_size": 463,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 493
+   }
+  },
+  {
+   "iter": 364,
+   "P_size": 464,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 494
+   }
+  },
+  {
+   "iter": 365,
+   "P_size": 465,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 495
+   }
+  },
+  {
+   "iter": 366,
+   "P_size": 466,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 496
+   }
+  },
+  {
+   "iter": 367,
+   "P_size": 467,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 497
+   }
+  },
+  {
+   "iter": 368,
+   "P_size": 468,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 498
+   }
+  },
+  {
+   "iter": 369,
+   "P_size": 469,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 499
+   }
+  },
+  {
+   "iter": 370,
+   "P_size": 470,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {
+    "pi_ratio": 500
+   }
+  },
+  {
+   "iter": 371,
+   "P_size": 471,
+   "N_size": 13,
+   "candidates": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "survivors": [
+    "pi_ratio",
+    "prime_exact",
+    "prime_jaccard"
+   ],
+   "killed_first": {}
+  }
+ ],
+ "P": [
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349,
+  350,
+  351,
+  352,
+  353,
+  354,
+  355,
+  356,
+  357,
+  358,
+  359,
+  360,
+  361,
+  362,
+  363,
+  364,
+  365,
+  366,
+  367,
+  368,
+  369,
+  370,
+  371,
+  372,
+  373,
+  374,
+  375,
+  376,
+  377,
+  378,
+  379,
+  380,
+  381,
+  382,
+  383,
+  384,
+  385,
+  386,
+  387,
+  388,
+  389,
+  390,
+  391,
+  392,
+  393,
+  394,
+  395,
+  396,
+  397,
+  398,
+  399,
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420,
+  421,
+  422,
+  423,
+  424,
+  425,
+  426,
+  427,
+  428,
+  429,
+  430,
+  431,
+  432,
+  433,
+  434,
+  435,
+  436,
+  437,
+  438,
+  439,
+  440,
+  441,
+  442,
+  443,
+  444,
+  445,
+  446,
+  447,
+  448,
+  449,
+  450,
+  451,
+  452,
+  453,
+  454,
+  455,
+  456,
+  457,
+  458,
+  459,
+  460,
+  461,
+  462,
+  463,
+  464,
+  465,
+  466,
+  467,
+  468,
+  469,
+  470,
+  471,
+  472,
+  473,
+  474,
+  475,
+  476,
+  477,
+  478,
+  479,
+  480,
+  481,
+  482,
+  483,
+  484,
+  485,
+  486,
+  487,
+  488,
+  489,
+  490,
+  491,
+  492,
+  493,
+  494,
+  495,
+  496,
+  497,
+  498,
+  499,
+  500
+ ]
+}

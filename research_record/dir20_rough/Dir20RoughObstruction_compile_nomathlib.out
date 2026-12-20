@@ -1,0 +1,115 @@
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:6:15: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:11:14: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:16:14: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:18:14: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:19:12: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:19:17: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:20:13: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:21:13: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:23:16: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:23:21: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:29:13: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:34:17: error(lean.unknownIdentifier): Unknown identifier `ℕ`
+
+Note: It is not possible to treat `ℕ` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+
+Hint: Perhaps you meant `Nat` in place of `ℕ`:
+  [apply] `Nat`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:38:13: error(lean.unknownIdentifier): Unknown constant `Nat.Prime`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:40:72: warning: declaration uses `sorry`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:40:72: error: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'Dir20Rough.S30' uses 'sorry' and/or contains errors
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:41:39: warning: declaration uses `sorry`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:41:39: error: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'Dir20Rough.S2' uses 'sorry' and/or contains errors
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:46:19: error(lean.unknownIdentifier): Unknown constant `Nat.Prime`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:50:2: warning: declaration uses `sorry`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:50:2: error: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'Dir20Rough.S2' uses 'sorry' and/or contains errors
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:52:60: warning: declaration uses `sorry`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:52:60: error: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'Dir20Rough.W2' uses 'sorry' and/or contains errors
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:55:2: warning: declaration uses `sorry`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:55:2: error: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'Dir20Rough.inW._redArg' uses 'sorry' and/or contains errors
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:60:2: warning: declaration uses `sorry`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:60:2: error: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'Dir20Rough.isF._redArg' uses 'sorry' and/or contains errors
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:69:47: warning: declaration uses `sorry`
+ar20_work/dir20_rough/Dir20RoughObstruction.lean:69:47: error: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'Dir20Rough.isRough._redArg' uses 'sorry' and/or contains errors

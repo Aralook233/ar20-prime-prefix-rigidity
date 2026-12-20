@@ -1,0 +1,15 @@
+tested=2000 fails=0 elapsed=15.3
+tested=4000 fails=0 elapsed=28.4
+tested=6000 fails=0 elapsed=43.0
+tested=8000 fails=0 elapsed=56.6
+tested=10000 fails=0 elapsed=71.6
+tested=12000 fails=0 elapsed=86.3
+tested=14000 fails=0 elapsed=100.0
+tested=16000 fails=0 elapsed=114.1
+tested=18000 fails=0 elapsed=128.5
+tested=20000 fails=0 elapsed=142.2
+tested=22000 fails=0 elapsed=157.9
+tested=24000 fails=0 elapsed=171.5
+tested=26000 fails=0 elapsed=186.1
+tested=28000 fails=0 elapsed=200.8
+PAIR2 DONE tested=28203 fails=0 time=203.2

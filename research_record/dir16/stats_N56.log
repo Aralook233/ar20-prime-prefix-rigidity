@@ -1,0 +1,7 @@
+F:\GoldBach\markel-lean\ar20_work\dir16\stats1.py:10: SyntaxWarning: invalid escape sequence '\{'
+  - coloop distribution: rows n in Z with rank(Z\{n}) < rank(Z)
+h 20 N56 Wmax 37 argmax 0x104041 distinct greedy row sets 97 distinct col seqs 483 coloopH 2 Wvals 9
+h 22 N56 Wmax 44 argmax 0x405d01 distinct greedy row sets 143 distinct col seqs 735 coloopH 4 Wvals 12
+h 24 N56 Wmax 44 argmax 0x11b83b1 distinct greedy row sets 186 distinct col seqs 1028 coloopH 9 Wvals 11
+h 26 N56 Wmax 48 argmax 0x5cdfd9d distinct greedy row sets 267 distinct col seqs 2899 coloopH 23 Wvals 13
+h 28 N56 Wmax 56 argmax 0x1169b2d1 distinct greedy row sets 384 distinct col seqs 6653 coloopH 55 Wvals 13

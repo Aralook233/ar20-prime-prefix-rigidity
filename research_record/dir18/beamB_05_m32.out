@@ -1,0 +1,6 @@
+m=32 D 64 n 31 h 3 deg g 0 |E| 28
+k 3 H=x^(D-k)+x^(D+k) support [61, 67] wt 2 g|H True
+preimage V exists: True
+V weight 27 inside S 14 outside S 13
+outside support [6, 12, 16, 26, 27, 36, 39, 41, 42, 48, 58, 60, 63]
+solution mod constant kernel (unique here since g=1): any preimage violates support S

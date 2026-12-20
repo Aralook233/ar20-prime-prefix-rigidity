@@ -1,0 +1,10 @@
+t 88 stats {(True, 1): 89, (False, 1): 46} found 0
+t 110 stats {(False, 1): 126, (True, 1): 161} found 0
+JUMP NONMAX t 145 x 122 d 2 n 5 D 133 passS True passS2 False
+S= [38, 52, 119, 122, 133]
+STATS {(False, 1): 86, (True, 1): 28, (False, 2): 1}
+t 203 stats {(False, 1): 1228, (True, 1): 243, (False, -1): 1} found 0
+JUMP NONMAX t 269 x 122 d 2 n 5 D 160 passS True passS2 False
+S= [50, 83, 122, 127, 160]
+STATS {(False, 1): 474, (True, 1): 92, (False, 2): 1}
+t 349 stats {(False, 1): 3194, (True, 1): 305} found 0

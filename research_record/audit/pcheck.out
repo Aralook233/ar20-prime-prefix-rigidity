@@ -1,0 +1,23 @@
+FAIL m 9 D 10 n 8 t 13 rB 5 rall 7 adm True t>D True
+FAIL m 10 D 13 n 9 t 14 rB 5 rall 8 adm True t>D True
+FAIL m 11 D 14 n 10 t 17 rB 7 rall 9 adm True t>D True
+FAIL m 12 D 17 n 11 t 19 rB 8 rall 10 adm True t>D True
+FAIL m 13 D 19 n 12 t 20 rB 8 rall 11 adm True t>D True
+FAIL m 14 D 20 n 13 t 22 rB 9 rall 12 adm True t>D True
+FAIL m 15 D 22 n 14 t 25 rB 11 rall 13 adm True t>D True
+FAIL m 16 D 25 n 15 t 28 rB 13 rall 14 adm True t>D True
+FAIL m 17 D 28 n 16 t 29 rB 13 rall 15 adm True t>D True
+FAIL m 18 D 29 n 17 t 32 rB 14 rall 16 adm True t>D True
+FAIL m 19 D 32 n 18 t 34 rB 15 rall 17 adm True t>D True
+FAIL m 20 D 34 n 19 t 35 rB 15 rall 18 adm True t>D True
+FAIL m 21 D 35 n 20 t 38 rB 18 rall 19 adm True t>D True
+FAIL m 22 D 38 n 21 t 40 rB 19 rall 20 adm True t>D True
+FAIL m 23 D 40 n 22 t 43 rB 19 rall 21 adm True t>D True
+FAIL m 24 D 43 n 23 t 47 rB 21 rall 22 adm True t>D True
+FAIL m 26 D 49 n 25 t 50 rB 23 rall 24 adm True t>D True
+FAIL m 27 D 50 n 26 t 52 rB 24 rall 25 adm True t>D True
+FAIL m 28 D 52 n 27 t 53 rB 24 rall 26 adm True t>D True
+FAIL m 29 D 53 n 28 t 55 rB 26 rall 27 adm True t>D True
+checked m=9..130; failures: 20 (all at m<30, expected: P_m is a >=30 invariant)
+m=30..130 failures: 0
+examples: [(9, 10, 13), (30, 55, 62), (31, 62, 64), (42, 89, 94), (100, 269, 272)]

@@ -1,0 +1,7 @@
+m 9 |S| 8 D 23 good 2 equals {empty,full}: True
+m 10 |S| 9 D 29 good 2 equals {empty,full}: True
+m 11 |S| 10 D 31 good 2 equals {empty,full}: True
+m 12 |S| 11 D 37 good 2 equals {empty,full}: True
+m 13 |S| 12 D 41 good 2 equals {empty,full}: True
+m 14 |S| 13 D 43 good 2 equals {empty,full}: True
+m 15 |S| 14 D 47 good 2 equals {empty,full}: True

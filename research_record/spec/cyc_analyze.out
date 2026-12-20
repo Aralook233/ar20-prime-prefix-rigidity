@@ -1,0 +1,12 @@
+verifying coset formula against direct linear algebra
+  N=7 ok (last random A gave dim 4)
+  N=9 ok (last random A gave dim 5)
+  N=11 ok (last random A gave dim 6)
+  N=13 ok (last random A gave dim 7)
+  N=15 ok (last random A gave dim 9)
+  N=21 ok (last random A gave dim 11)
+  N=25 ok (last random A gave dim 13)
+  N=27 ok (last random A gave dim 14)
+  N=33 ok (last random A gave dim 17)
+  N=35 ok (last random A gave dim 18)
+coset formula verified

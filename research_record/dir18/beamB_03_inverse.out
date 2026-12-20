@@ -1,0 +1,6 @@
+m 35 H wt 10 support [18, 19, 24, 42, 61, 85, 104, 122, 127, 128]
+  solved V? False
+  found in-image H after 1 tries, wt 36 V weight 40 inside S 18 outside 22 outside first [3, 15, 16, 21, 23, 26, 30, 37, 39, 41, 45, 54, 57, 59, 60, 61, 65, 66, 69, 70]
+m 60 H wt 28 support [6, 7, 12, 16, 28, 33, 42, 49, 72, 93, 94, 97, 109, 117, 161, 169, 181, 184, 185, 206, 229, 236, 245, 250, 262, 266, 271, 272]
+  solved V? False
+  found in-image H after 14 tries, wt 64 V weight 61 inside S 21 outside 40 outside first [12, 23, 24, 26, 31, 33, 37, 39, 46, 51, 54, 56, 59, 65, 66, 70, 72, 75, 76, 79]

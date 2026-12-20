@@ -1,0 +1,6 @@
+K=16 core S_16 (|core|=16) extra=3: counterexamples 0: []
+K=20 core S_20 (|core|=20) extra=3: counterexamples 0: []
+K=24 core S_24 (|core|=24) extra=3: counterexamples 3: [(2, 28, 58), (5, 27, 54), (6, 27, 54)]
+K=28 core S_28 (|core|=28) extra=3: counterexamples 0: []
+K=32 core S_32 (|core|=32) extra=3: counterexamples 0: []
+K=36 core S_36 (|core|=36) extra=3: counterexamples 0: []

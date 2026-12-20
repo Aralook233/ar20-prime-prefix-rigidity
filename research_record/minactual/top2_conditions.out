@@ -1,0 +1,2 @@
+m=8..3000 with top-two support necessary conditions satisfied: [] count 0
+counts a=1,2 among m {1: 433, 2: 435}

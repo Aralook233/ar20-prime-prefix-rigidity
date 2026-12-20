@@ -1,0 +1,90 @@
+=== h=10 N=56 m=5 Hcount=32 z=28 distinct greedy bases=13
+ R=[3, 6, 9, 11, 12] freq=10 coverage=10 ANFdeg=4 n_hyperplane_factors=0 residual_weight=10 residual_is_one=False
+     residual ANFdeg=4
+ R=[3, 6, 9, 11, 15] freq=8 coverage=12 ANFdeg=4 n_hyperplane_factors=0 residual_weight=12 residual_is_one=False
+     residual ANFdeg=4
+ R=[3, 6, 11, 15, 16] freq=2 coverage=14 ANFdeg=4 n_hyperplane_factors=0 residual_weight=14 residual_is_one=False
+     residual ANFdeg=4
+ R=[3, 6, 9, 11, 16] freq=2 coverage=15 ANFdeg=5 n_hyperplane_factors=0 residual_weight=15 residual_is_one=False
+     residual ANFdeg=5
+ R=[3, 6, 11, 12, 16] freq=2 coverage=16 ANFdeg=4 n_hyperplane_factors=0 residual_weight=16 residual_is_one=False
+     residual ANFdeg=4
+ R=[3, 11, 12, 15, 16] freq=1 coverage=14 ANFdeg=4 n_hyperplane_factors=0 residual_weight=14 residual_is_one=False
+     residual ANFdeg=4
+ R=[3, 6, 11, 15, 18] freq=1 coverage=11 ANFdeg=5 n_hyperplane_factors=0 residual_weight=11 residual_is_one=False
+     residual ANFdeg=5
+ R=[3, 6, 11, 16, 18] freq=1 coverage=12 ANFdeg=4 n_hyperplane_factors=0 residual_weight=12 residual_is_one=False
+     residual ANFdeg=4
+ R=[3, 6, 11, 12, 15] freq=1 coverage=14 ANFdeg=4 n_hyperplane_factors=0 residual_weight=14 residual_is_one=False
+     residual ANFdeg=4
+ R=[3, 11, 15, 16, 18] freq=1 coverage=6 ANFdeg=3 n_hyperplane_factors=1 residual_weight=22 residual_is_one=False
+     residual ANFdeg=3
+ R=[3, 6, 9, 12, 15] freq=1 coverage=13 ANFdeg=5 n_hyperplane_factors=0 residual_weight=13 residual_is_one=False
+     residual ANFdeg=5
+ R=[3, 6, 9, 16, 18] freq=1 coverage=13 ANFdeg=5 n_hyperplane_factors=0 residual_weight=13 residual_is_one=False
+     residual ANFdeg=5
+ random R=[12, 39, 48, 51, 56] coverage=11 ANFdeg=5 n_hyperplane_factors=0 residual_weight=11 residual_is_one=False
+ random R=[9, 11, 21, 33, 48] coverage=10 ANFdeg=4 n_hyperplane_factors=0 residual_weight=10 residual_is_one=False
+ random R=[27, 31, 33, 42, 51] coverage=12 ANFdeg=4 n_hyperplane_factors=0 residual_weight=12 residual_is_one=False
+ random R=[3, 11, 16, 33, 54] coverage=6 ANFdeg=4 n_hyperplane_factors=1 residual_weight=22 residual_is_one=False
+ random R=[3, 27, 30, 41, 48] coverage=7 ANFdeg=5 n_hyperplane_factors=1 residual_weight=23 residual_is_one=False
+=== h=12 N=56 m=6 Hcount=64 z=28 distinct greedy bases=15
+ R=[3, 6, 9, 11, 12, 15] freq=23 coverage=23 ANFdeg=6 n_hyperplane_factors=0 residual_weight=23 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 9, 11, 12, 16] freq=8 coverage=21 ANFdeg=6 n_hyperplane_factors=0 residual_weight=21 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 9, 11, 15, 16] freq=7 coverage=24 ANFdeg=5 n_hyperplane_factors=0 residual_weight=24 residual_is_one=False
+     residual ANFdeg=5
+ R=[3, 6, 9, 11, 15, 18] freq=5 coverage=22 ANFdeg=5 n_hyperplane_factors=0 residual_weight=22 residual_is_one=False
+     residual ANFdeg=5
+ R=[3, 6, 9, 11, 16, 18] freq=4 coverage=25 ANFdeg=6 n_hyperplane_factors=0 residual_weight=25 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 11, 15, 16, 18] freq=3 coverage=19 ANFdeg=6 n_hyperplane_factors=0 residual_weight=19 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 11, 12, 15, 16] freq=3 coverage=24 ANFdeg=5 n_hyperplane_factors=0 residual_weight=24 residual_is_one=False
+     residual ANFdeg=5
+ R=[3, 6, 9, 11, 12, 18] freq=3 coverage=17 ANFdeg=6 n_hyperplane_factors=0 residual_weight=17 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 11, 12, 16, 26] freq=2 coverage=20 ANFdeg=5 n_hyperplane_factors=0 residual_weight=20 residual_is_one=False
+     residual ANFdeg=5
+ R=[3, 6, 9, 11, 18, 21] freq=1 coverage=17 ANFdeg=6 n_hyperplane_factors=0 residual_weight=17 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 9, 11, 15, 37] freq=1 coverage=19 ANFdeg=6 n_hyperplane_factors=0 residual_weight=19 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 11, 12, 15, 23] freq=1 coverage=23 ANFdeg=6 n_hyperplane_factors=0 residual_weight=23 residual_is_one=False
+     residual ANFdeg=6
+ random R=[9, 12, 21, 39, 48, 51] coverage=28 ANFdeg=5 n_hyperplane_factors=0 residual_weight=28 residual_is_one=False
+ random R=[11, 31, 33, 42, 48, 54] coverage=20 ANFdeg=5 n_hyperplane_factors=0 residual_weight=20 residual_is_one=False
+ random R=[3, 11, 16, 27, 33, 51] coverage=21 ANFdeg=6 n_hyperplane_factors=0 residual_weight=21 residual_is_one=False
+ random R=[3, 27, 30, 41, 45, 54] coverage=20 ANFdeg=5 n_hyperplane_factors=0 residual_weight=20 residual_is_one=False
+ random R=[11, 18, 21, 31, 39, 46] coverage=15 ANFdeg=6 n_hyperplane_factors=0 residual_weight=15 residual_is_one=False
+=== h=14 N=56 m=7 Hcount=128 z=28 distinct greedy bases=27
+ R=[3, 6, 9, 11, 12, 15, 16] freq=39 coverage=39 ANFdeg=7 n_hyperplane_factors=0 residual_weight=39 residual_is_one=False
+     residual ANFdeg=7
+ R=[3, 6, 9, 11, 12, 15, 18] freq=21 coverage=37 ANFdeg=7 n_hyperplane_factors=0 residual_weight=37 residual_is_one=False
+     residual ANFdeg=7
+ R=[3, 6, 9, 11, 15, 16, 18] freq=14 coverage=48 ANFdeg=6 n_hyperplane_factors=0 residual_weight=48 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 9, 11, 12, 16, 18] freq=9 coverage=40 ANFdeg=6 n_hyperplane_factors=0 residual_weight=40 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 9, 11, 12, 15, 21] freq=7 coverage=38 ANFdeg=6 n_hyperplane_factors=0 residual_weight=38 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 9, 11, 12, 15, 23] freq=5 coverage=47 ANFdeg=7 n_hyperplane_factors=0 residual_weight=47 residual_is_one=False
+     residual ANFdeg=7
+ R=[3, 6, 11, 12, 15, 16, 18] freq=3 coverage=47 ANFdeg=7 n_hyperplane_factors=0 residual_weight=47 residual_is_one=False
+     residual ANFdeg=7
+ R=[3, 6, 9, 11, 15, 18, 21] freq=3 coverage=41 ANFdeg=7 n_hyperplane_factors=0 residual_weight=41 residual_is_one=False
+     residual ANFdeg=7
+ R=[3, 6, 9, 11, 12, 16, 23] freq=3 coverage=39 ANFdeg=7 n_hyperplane_factors=0 residual_weight=39 residual_is_one=False
+     residual ANFdeg=7
+ R=[3, 6, 11, 12, 15, 16, 26] freq=2 coverage=44 ANFdeg=6 n_hyperplane_factors=0 residual_weight=44 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 11, 12, 15, 16, 23] freq=2 coverage=46 ANFdeg=6 n_hyperplane_factors=0 residual_weight=46 residual_is_one=False
+     residual ANFdeg=6
+ R=[3, 6, 9, 11, 12, 15, 24] freq=2 coverage=37 ANFdeg=7 n_hyperplane_factors=0 residual_weight=37 residual_is_one=False
+     residual ANFdeg=7
+ random R=[9, 11, 12, 21, 39, 48, 51] coverage=33 ANFdeg=7 n_hyperplane_factors=0 residual_weight=33 residual_is_one=False
+ random R=[16, 27, 31, 33, 42, 48, 56] coverage=37 ANFdeg=7 n_hyperplane_factors=0 residual_weight=37 residual_is_one=False
+ random R=[3, 11, 27, 30, 33, 41, 51] coverage=28 ANFdeg=6 n_hyperplane_factors=0 residual_weight=28 residual_is_one=False
+ random R=[11, 18, 21, 31, 39, 45, 46] coverage=38 ANFdeg=6 n_hyperplane_factors=0 residual_weight=38 residual_is_one=False
+ random R=[3, 24, 37, 42, 48, 51, 54] coverage=48 ANFdeg=6 n_hyperplane_factors=0 residual_weight=48 residual_is_one=False

@@ -1,0 +1,58 @@
+'Conjectures.TriangleLogSaving.FINITE_BASE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.shiftedExponents_primeComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.TriangleLogSaving.C_PC_implies_Pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.C_PC_iff_rank_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.kernelSupportRigid_of_C_PC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.ar20_of_C_PC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.ar20_of_C_PC_Fstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.Pm_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.rigid_succ_of_Pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.rigid_of_forall_Pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.kernelSupportRigid_of_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.kernelSupportRigid_of_Pm_and_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.TriangleLogSaving.ar20_of_Pm_and_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.ar20_of_kernelSupportRigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.crossing_even_of_kernelSupportRigid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.TriangleLogSaving.Pcond_iff_rank_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.crossing_even_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.TriangleLogSaving.ar20_of_C_PC : Conjectures.TriangleLogSaving.C_PC →
+  ∀ (m : ℕ),
+    9 ≤ m →
+      have S := Finset.image (Nat.nth Nat.Prime) (Finset.Ico 1 m);
+      ∀ V ∈ S.powerset, (∀ (k : ℕ), 0 < k → Even {p ∈ S | p + k ∈ S ∧ ¬(p ∈ V ↔ p + k ∈ V)}.card) → V = ∅ ∨ V = S
+Conjectures.TriangleLogSaving.C_PC : Prop
+Conjectures.TriangleLogSaving.FINITE_BASE : Conjectures.TriangleLogSaving.FiniteBase
+Conjectures.TriangleLogSaving.C_PC_implies_Pm : Conjectures.TriangleLogSaving.C_PC →
+  ∀ (m : ℕ), 30 ≤ m → Conjectures.TriangleLogSaving.Pm m
+def Conjectures.TriangleLogSaving.C_PC : Prop :=
+∀ (S : Finset ℕ),
+  Conjectures.TriangleLogSaving.shiftedExponents 30 ⊆ S →
+    Conjectures.TriangleLogSaving.PrimeComplete S →
+      (∀ x ∈ S, Conjectures.TriangleLogSaving.Allowed x) →
+        S.Nonempty →
+          ∀ (t : ℕ),
+            S.sup id < t →
+              Conjectures.TriangleLogSaving.Admissible t → Conjectures.TriangleLogSaving.Pcond S t (S.sup id)
+def Conjectures.TriangleLogSaving.Allowed : ℕ → Prop :=
+fun x =>
+  ∀ q ∈ Conjectures.TriangleLogSaving.Qsmall,
+    ¬(Conjectures.TriangleLogSaving.rq q < x ∧ x % q = Conjectures.TriangleLogSaving.rq q)
+def Conjectures.TriangleLogSaving.Admissible : ℕ → Prop :=
+fun t =>
+  ∀ q ∈ Conjectures.TriangleLogSaving.Qsmall,
+    ¬(Conjectures.TriangleLogSaving.rq q < t ∧ t % q = Conjectures.TriangleLogSaving.rq q)
+def Conjectures.TriangleLogSaving.Pcond : Finset ℕ → ℕ → ℕ → Prop :=
+fun S t D =>
+  ∀ (w : ℕ → Conjectures.TriangleLogSaving.F2),
+    (∀ p ∉ S, w p = 0) →
+      (∀ (k : ℕ), 0 < k → k ≤ D → t - k ∉ S → Conjectures.TriangleLogSaving.dpair S w k = 0) → ∃ c, ∀ p ∈ S, w p = c
+def Conjectures.TriangleLogSaving.Pm : ℕ → Prop :=
+fun m =>
+  Conjectures.TriangleLogSaving.Pcond (Conjectures.TriangleLogSaving.shiftedExponents m)
+    (Conjectures.TriangleLogSaving.stepPoint m) (Conjectures.TriangleLogSaving.topPoint m)

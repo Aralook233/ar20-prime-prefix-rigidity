@@ -1,0 +1,12 @@
+t=253 done subsets=8192 nb=95 nc=13 elapsed=6.5s cum_subsets=8192 fails=0
+t=259 done subsets=8192 nb=96 nc=13 elapsed=13.3s cum_subsets=16384 fails=0
+t=260 done subsets=8192 nb=97 nc=13 elapsed=19.6s cum_subsets=24576 fails=0
+t=269 done subsets=65536 nb=98 nc=16 elapsed=77.3s cum_subsets=90112 fails=0
+t=272 done subsets=65536 nb=99 nc=16 elapsed=136.5s cum_subsets=155648 fails=0
+t=277 done subsets=131072 nb=100 nc=17 elapsed=257.3s cum_subsets=286720 fails=0
+t=280 done subsets=262144 nb=101 nc=18 elapsed=499.8s cum_subsets=548864 fails=0
+t=283 done subsets=262144 nb=102 nc=18 elapsed=815.8s cum_subsets=811008 fails=0
+t=284 done subsets=262144 nb=103 nc=18 elapsed=1222.0s cum_subsets=1073152 fails=0
+t=287 done subsets=262144 nb=104 nc=18 elapsed=1503.9s cum_subsets=1335296 fails=0
+t=292 done subsets=262144 nb=105 nc=18 elapsed=1940.8s cum_subsets=1597440 fails=0
+t=295 done subsets=524288 nb=106 nc=19 elapsed=2916.4s cum_subsets=2121728 fails=0

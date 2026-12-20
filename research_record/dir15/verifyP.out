@@ -1,0 +1,21 @@
+m 50 good 22 bad 20 elapsed 1.6
+m 100 good 72 bad 20 elapsed 3.8
+m 150 good 122 bad 20 elapsed 6.2
+m 200 good 172 bad 20 elapsed 9.1
+m 250 good 222 bad 20 elapsed 12.9
+m 300 good 272 bad 20 elapsed 17.1
+m 350 good 322 bad 20 elapsed 22.9
+m 400 good 372 bad 20 elapsed 29.6
+m 450 good 422 bad 20 elapsed 38.2
+m 500 good 472 bad 20 elapsed 48.8
+FINAL 9..500 good 472 bad list [(9, 5, 7), (10, 5, 8), (11, 7, 9), (12, 8, 10), (13, 8, 11), (14, 9, 12), (15, 11, 13), (16, 13, 14), (17, 13, 15), (18, 14, 16), (19, 15, 17), (20, 15, 18), (21, 18, 19), (22, 19, 20), (23, 19, 21), (24, 21, 22), (26, 23, 24), (27, 24, 25), (28, 24, 26), (29, 26, 27)] elapsed 48.8
+SAMPLE m 600 n 599 D 2203 rB 598 n-1 598 OK elapsed 49.1
+SAMPLE m 700 n 699 D 2638 rB 698 n-1 698 OK elapsed 49.6
+SAMPLE m 800 n 799 D 3065 rB 798 n-1 798 OK elapsed 50.2
+SAMPLE m 900 n 899 D 3497 rB 898 n-1 898 OK elapsed 51.0
+SAMPLE m 1000 n 999 D 3958 rB 998 n-1 998 OK elapsed 51.9
+SAMPLE m 1200 n 1199 D 4865 rB 1198 n-1 1198 OK elapsed 53.3
+SAMPLE m 1500 n 1499 D 6275 rB 1498 n-1 1498 OK elapsed 55.5
+SAMPLE m 2000 n 1999 D 8693 rB 1998 n-1 1998 OK elapsed 59.9
+SAMPLE m 2500 n 2499 D 11152 rB 2498 n-1 2498 OK elapsed 67.7
+SAMPLE m 3000 n 2999 D 13723 rB 2998 n-1 2998 OK elapsed 79.3

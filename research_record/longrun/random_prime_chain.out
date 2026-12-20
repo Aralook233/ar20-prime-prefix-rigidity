@@ -1,0 +1,21 @@
+trial 0 run 22 D 320 time 0.5
+trial 10 run 20 D 320 time 5.0
+trial 20 run 21 D 320 time 10.0
+trial 30 run 21 D 320 time 14.4
+trial 40 run 31 D 320 time 18.4
+trial 50 run 21 D 320 time 21.5
+trial 60 run 24 D 320 time 24.5
+trial 70 run 22 D 320 time 27.6
+trial 80 run 20 D 320 time 30.6
+trial 90 run 23 D 320 time 34.9
+trial 100 run 23 D 320 time 39.9
+trial 110 run 19 D 320 time 45.0
+trial 120 run 23 D 320 time 48.5
+trial 130 run 21 D 320 time 51.7
+trial 140 run 18 D 320 time 54.7
+trial 150 run 19 D 320 time 57.8
+trial 160 run 21 D 320 time 60.8
+trial 170 run 21 D 320 time 64.0
+trial 180 run 21 D 320 time 67.7
+trial 190 run 24 D 320 time 71.5
+none found

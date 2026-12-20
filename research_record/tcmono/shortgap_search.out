@@ -1,0 +1,20 @@
+t 88 g_t 3 A tail >=maxB [85]
+t 88 passing sets 387 deletion tests 156 fails 0
+t 110 g_t 6 A tail >=maxB [104, 109]
+t 110 passing sets 395 deletion tests 429 fails 0
+t 145 g_t 5 A tail >=maxB [140, 143]
+SHORTGAP MONO FAIL t 145 x 143 D 143 n 4 rank2 1 n2-1 2
+S= [49, 94, 139, 143]
+t 145 passing sets 397 deletion tests 783 fails 1
+t 203 g_t 4 A tail >=maxB [199, 200]
+SHORTGAP MONO FAIL t 203 x 109 D 199 n 5 rank2 2 n2-1 3
+S= [38, 98, 109, 139, 199]
+t 203 passing sets 397 deletion tests 1701 fails 1
+t 269 g_t 9 A tail >=maxB [260, 262, 263, 265]
+SHORTGAP MONO FAIL t 269 x 263 D 263 n 4 rank2 1 n2-1 2
+S= [178, 208, 238, 263]
+t 269 passing sets 399 deletion tests 2609 fails 1
+t 349 g_t 5 A tail >=maxB [344, 347]
+SHORTGAP MONO FAIL t 349 x 347 D 347 n 4 rank2 1 n2-1 2
+S= [83, 119, 155, 347]
+t 349 passing sets 400 deletion tests 3798 fails 1

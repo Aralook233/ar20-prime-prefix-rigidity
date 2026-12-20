@@ -1,0 +1,20 @@
+import Ar20Endpoint
+open scoped BigOperators
+#check @Module.finrank_fintype_fun_eq_card
+#check @Fintype.card_coe
+#check @LinearMap.finrank_range_add_finrank_ker
+#check @Submodule.finrank_span_eq_card
+#check @finrank_span_singleton
+#check @finrank_span_set_eq_card
+#check @Submodule.mem_span_singleton
+#check @Submodule.eq_of_le_of_finrank_eq
+#check @Submodule.finrank_eq_zero
+#check @Matrix.rank
+#check @Matrix.mulVecLin
+#check @Matrix.mulVec
+#check @Matrix.rank_eq_finrank_span_row
+#check @Finset.sum_attach
+#check @Finset.sum_coe_sort
+#check @Finset.sum_subtype
+#check @LinearMap.ext
+#check @LinearMap.mem_ker

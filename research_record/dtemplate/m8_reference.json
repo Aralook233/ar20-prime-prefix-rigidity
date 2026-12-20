@@ -1,0 +1,49 @@
+{
+ "m": 8,
+ "S": [
+  0,
+  1,
+  2,
+  4,
+  5,
+  7,
+  8
+ ],
+ "n": 7,
+ "D": 8,
+ "t": 10,
+ "B": [
+  1,
+  4,
+  7
+ ],
+ "difference_multiplicity": {
+  "1": 4,
+  "2": 3,
+  "3": 4,
+  "4": 3,
+  "5": 2,
+  "6": 2,
+  "7": 2,
+  "8": 1
+ },
+ "unique_differences": [
+  8
+ ],
+ "mod4_template_support": [
+  1,
+  5,
+  7
+ ],
+ "mod4_template_complement": [
+  0,
+  2,
+  4,
+  8
+ ],
+ "mod4_template_syndrome": [],
+ "mod4_template_in_full_kernel": true,
+ "rank_B_rows": 3,
+ "n_minus_1": 6,
+ "note": "m=8 is the exceptional non-rigid value: mod-4 residue partition {5,13,17} (exponents {1,5,7}) is a full-row kernel vector; m>=9 has no such kernel vector."
+}

@@ -1,0 +1,68 @@
+F:\GoldBach\markel-lean\ar20_work\dir16\commonbasis.py:14: SyntaxWarning: invalid escape sequence '\ '
+  - else R = F �� S, S subset of Z \ (F �� L), |S| = m-|F|.
+h=20 N=56 m=10 z=28
+   L(loop-union,11): [11, 15, 16, 21, 23, 26, 30, 41, 44, 48, 56]
+   F(coloop-union,1): [31]
+   F��L: []  |F|=1
+   pool: [3, 6, 9, 12, 18, 24, 27, 33, 36, 37, 39, 42, 45, 46, 51, 54]; need 9; total 11440
+   common_basis: NO reason=None count=0 found=None elapsed=0.06
+h=22 N=56 m=11 z=28
+   L(loop-union,10): [12, 15, 16, 21, 23, 30, 33, 44, 54, 56]
+   F(coloop-union,1): [31]
+   F��L: []  |F|=1
+   pool: [3, 6, 9, 11, 18, 24, 26, 27, 36, 37, 39, 41, 42, 45, 46, 48, 51]; need 10; total 19448
+   common_basis: NO reason=None count=0 found=None elapsed=0.1
+h=24 N=56 m=12 z=28
+   L(loop-union,7): [16, 21, 23, 30, 33, 44, 56]
+   F(coloop-union,2): [31, 37]
+   F��L: []  |F|=2
+   pool: [3, 6, 9, 11, 12, 15, 18, 24, 26, 27, 36, 39, 41, 42, 45, 46, 48, 51, 54]; need 10; total 92378
+   common_basis: NO reason=None count=0 found=None elapsed=0.51
+h=26 N=56 m=13 z=28
+   L(loop-union,10): [15, 18, 21, 23, 30, 31, 33, 44, 54, 56]
+   F(coloop-union,7): [24, 26, 31, 33, 37, 44, 46]
+   F��L: [31, 33, 44]  |F|=7
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0
+h=28 N=56 m=14 z=28
+   L(loop-union,14): [15, 16, 18, 21, 23, 24, 30, 31, 33, 41, 42, 44, 54, 56]
+   F(coloop-union,15): [3, 15, 16, 18, 24, 26, 31, 33, 37, 41, 42, 44, 45, 46, 56]
+   F��L: [15, 16, 18, 24, 31, 33, 41, 42, 44, 56]  |F|=15
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0
+h=20 N=40 m=10 z=19
+   L(loop-union,7): [11, 15, 16, 21, 23, 26, 30]
+   F(coloop-union,9): [3, 12, 15, 21, 26, 27, 30, 31, 36]
+   F��L: [15, 21, 26, 30]  |F|=9
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0
+h=22 N=44 m=11 z=22
+   L(loop-union,8): [12, 15, 16, 21, 23, 30, 33, 44]
+   F(coloop-union,11): [6, 12, 15, 26, 27, 30, 31, 33, 36, 41, 44]
+   F��L: [12, 15, 30, 33, 44]  |F|=11
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0
+h=24 N=48 m=12 z=25
+   L(loop-union,6): [16, 21, 23, 30, 33, 44]
+   F(coloop-union,6): [15, 26, 30, 31, 36, 37]
+   F��L: [30]  |F|=6
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0
+h=26 N=52 m=13 z=26
+   L(loop-union,8): [15, 18, 21, 23, 30, 31, 33, 44]
+   F(coloop-union,16): [11, 16, 18, 21, 24, 26, 30, 31, 33, 37, 39, 41, 44, 45, 46, 48]
+   F��L: [18, 21, 30, 31, 33, 44]  |F|=16
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0
+h=28 N=56 m=14 z=28
+   L(loop-union,14): [15, 16, 18, 21, 23, 24, 30, 31, 33, 41, 42, 44, 54, 56]
+   F(coloop-union,15): [3, 15, 16, 18, 24, 26, 31, 33, 37, 41, 42, 44, 45, 46, 56]
+   F��L: [15, 16, 18, 24, 31, 33, 41, 42, 44, 56]  |F|=15
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0
+h=30 N=60 m=15 z=32
+   L(loop-union,13): [16, 21, 23, 24, 26, 30, 36, 41, 44, 54, 56, 57, 58]
+   F(coloop-union,6): [21, 27, 33, 46, 57, 58]
+   F��L: [21, 57, 58]  |F|=6
+   pool: None; need None; total None
+   common_basis: NO reason=F �� L nonempty count=None found=None elapsed=0.0

@@ -1,0 +1,18 @@
+pool 160
+tested 50 bad 0 last h 28 time 0.0
+tested 100 bad 0 last h 24 time 0.1
+tested 150 bad 0 last h 52 time 0.2
+tested 200 bad 0 last h 34 time 0.3
+tested 250 bad 0 last h 26 time 0.3
+tested 300 bad 0 last h 28 time 0.3
+tested 350 bad 0 last h 32 time 0.3
+tested 400 bad 0 last h 20 time 0.4
+tested 450 bad 0 last h 44 time 0.5
+tested 500 bad 0 last h 30 time 0.5
+tested 550 bad 0 last h 50 time 0.5
+tested 600 bad 0 last h 36 time 0.6
+tested 650 bad 0 last h 40 time 0.6
+tested 700 bad 0 last h 24 time 0.7
+tested 750 bad 0 last h 56 time 0.8
+tested 800 bad 0 last h 44 time 0.8
+DONE tested 800 bad 0

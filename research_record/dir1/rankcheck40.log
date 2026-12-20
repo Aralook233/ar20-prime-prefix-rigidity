@@ -1,0 +1,100 @@
+h=0 Hcount=1 bad(dim!=1)=0 elapsed=0.0
+h=1 Hcount=1 bad(dim!=1)=0 elapsed=0.0
+h=2 Hcount=2 bad(dim!=1)=2 elapsed=0.0
+  BAD H=5
+  BAD H=7
+h=3 Hcount=2 bad(dim!=1)=2 elapsed=0.0
+  BAD H=9
+  BAD H=f
+h=4 Hcount=4 bad(dim!=1)=3 elapsed=0.0
+  BAD H=1b
+  BAD H=11
+  BAD H=15
+h=5 Hcount=4 bad(dim!=1)=3 elapsed=0.0
+  BAD H=33
+  BAD H=2d
+  BAD H=3f
+h=6 Hcount=8 bad(dim!=1)=3 elapsed=0.0
+  BAD H=41
+  BAD H=77
+  BAD H=6b
+h=7 Hcount=8 bad(dim!=1)=3 elapsed=0.0
+  BAD H=c3
+  BAD H=99
+  BAD H=bd
+h=8 Hcount=16 bad(dim!=1)=1 elapsed=0.0
+  BAD H=145
+h=9 Hcount=16 bad(dim!=1)=0 elapsed=0.0
+h=10 Hcount=32 bad(dim!=1)=0 elapsed=0.0
+h=11 Hcount=32 bad(dim!=1)=0 elapsed=0.0
+h=12 Hcount=64 bad(dim!=1)=4 elapsed=0.0
+  BAD H=1249
+  BAD H=1fbf
+  BAD H=1aeb
+  BAD H=19f3
+h=13 Hcount=64 bad(dim!=1)=2 elapsed=0.0
+  BAD H=2f3d
+  BAD H=20c1
+h=14 Hcount=128 bad(dim!=1)=4 elapsed=0.0
+  BAD H=5e3d
+  BAD H=6143
+  BAD H=7147
+  BAD H=4491
+h=15 Hcount=128 bad(dim!=1)=4 elapsed=0.0
+  BAD H=e247
+  BAD H=93c9
+  BAD H=a3c5
+  BAD H=cdb3
+h=16 Hcount=256 bad(dim!=1)=9 elapsed=0.0
+  BAD H=15835
+  BAD H=156d5
+  BAD H=1e44f
+  BAD H=1b45b
+  BAD H=19ab3
+  BAD H=1b39b
+  BAD H=126c9
+  BAD H=13d79
+  BAD H=1dff7
+h=17 Hcount=256 bad(dim!=1)=9 elapsed=0.0
+  BAD H=26019
+  BAD H=22cd1
+  BAD H=2dced
+  BAD H=36b5b
+  BAD H=3e85f
+  BAD H=2afd5
+  BAD H=2d4ad
+  BAD H=3fb7f
+  BAD H=3478b
+h=18 Hcount=512 bad(dim!=1)=9 elapsed=0.0
+  BAD H=54015
+  BAD H=438e1
+  BAD H=7b26f
+  BAD H=5bded
+  BAD H=4c519
+  BAD H=7f07f
+  BAD H=6888b
+  BAD H=67573
+  BAD H=70d87
+h=19 Hcount=512 bad(dim!=1)=0 elapsed=0.0
+h=20 Hcount=1024 bad(dim!=1)=0 elapsed=0.0
+h=21 Hcount=1024 bad(dim!=1)=0 elapsed=0.0
+h=22 Hcount=2048 bad(dim!=1)=0 elapsed=0.0
+h=23 Hcount=2048 bad(dim!=1)=0 elapsed=0.0
+h=24 Hcount=4096 bad(dim!=1)=0 elapsed=0.0
+h=25 Hcount=4096 bad(dim!=1)=0 elapsed=0.0
+h=26 Hcount=8192 bad(dim!=1)=0 elapsed=0.0
+h=27 Hcount=8192 bad(dim!=1)=0 elapsed=0.1
+h=28 Hcount=16384 bad(dim!=1)=0 elapsed=0.1
+h=29 Hcount=16384 bad(dim!=1)=0 elapsed=0.1
+h=30 Hcount=32768 bad(dim!=1)=0 elapsed=0.2
+h=31 Hcount=32768 bad(dim!=1)=0 elapsed=0.3
+h=32 Hcount=65536 bad(dim!=1)=0 elapsed=0.4
+h=33 Hcount=65536 bad(dim!=1)=0 elapsed=0.6
+h=34 Hcount=131072 bad(dim!=1)=0 elapsed=1.0
+h=35 Hcount=131072 bad(dim!=1)=0 elapsed=1.4
+h=36 Hcount=262144 bad(dim!=1)=0 elapsed=2.2
+h=37 Hcount=262144 bad(dim!=1)=0 elapsed=3.0
+h=38 Hcount=524288 bad(dim!=1)=0 elapsed=4.8
+h=39 Hcount=524288 bad(dim!=1)=0 elapsed=6.9
+h=40 Hcount=1048576 bad(dim!=1)=0 elapsed=10.9
+TOTAL BAD 58

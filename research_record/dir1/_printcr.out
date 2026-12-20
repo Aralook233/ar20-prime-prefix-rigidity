@@ -1,0 +1,97 @@
+info: mathlib: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://gh-proxy.com/https://github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+ar20_work\dir1\_printcr.lean:83:2: error: Tactic `decide` failed to reduce
+  @decide (allGood = true) (instDecidableEqBool allGood true)
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqBool`, `instDecidableEqNat`, `Bool.decEq`, and `Nat.decEq`, reduction got stuck at
+  (computeRank 0 0).beq (0 / 2)
+@[reducible] def computeRank : Nat → Nat → Nat :=
+fun h mask =>
+  (have H := buildH h mask;
+    have a0 := Array.replicate 57 0;
+    do
+    let __s ←
+      forIn [:57] a0 fun n __s =>
+          have a0 := __s;
+          have s := aPref >>> n &&& 1;
+          do
+          let __s ←
+            forIn [1:h.min n + 1] s fun i __s =>
+                have s := __s;
+                if (H >>> i &&& 1 == 1) = true then
+                  have s := s ^^^ a0[n - i]!;
+                  pure (ForInStep.yield s)
+                else pure (ForInStep.yield s)
+          have s : Nat := __s
+          have a0 : Array Nat := a0.set! n s
+          pure (ForInStep.yield a0)
+    have a0 : Array Nat := __s
+    have nvar : Nat := h / 2 + 1
+    have basis : Array Nat := Array.replicate nvar 0
+    have rank : Nat := 0
+    let __s ←
+      forIn [:57] (basis, rank) fun n __s =>
+          have basis := __s.fst;
+          have rank := __s.snd;
+          if (aPref >>> n &&& 1 == 0) = true then
+            have x := 0;
+            do
+            let __s ←
+              forIn [:n.min h + 1] x fun j __s =>
+                  have x := __s;
+                  if (a0[n - j]! == 1) = true then
+                    have vi := if j ≤ h - j then j else h - j;
+                    have x := x ^^^ 1 <<< vi;
+                    pure (ForInStep.yield x)
+                  else pure (ForInStep.yield x)
+            have x : Nat := __s
+            let __s ←
+              forIn [:nvar + 1] (basis, rank, x) fun x __s =>
+                  have basis := __s.fst;
+                  have __s := __s.snd;
+                  have rank := __s.fst;
+                  have x := __s.snd;
+                  if (x != 0) = true then
+                    have p := x.log2;
+                    if (basis[p]! == 0) = true then
+                      have basis := basis.set! p x;
+                      have rank := rank + 1;
+                      have x := 0;
+                      pure (ForInStep.yield (basis, rank, x))
+                    else
+                      have x := x ^^^ basis[p]!;
+                      pure (ForInStep.yield (basis, rank, x))
+                  else pure (ForInStep.yield (basis, rank, x))
+            have basis : Array Nat := __s.fst
+            have __s : Nat × Nat := __s.snd
+            have rank : Nat := __s.fst
+            pure (ForInStep.yield (basis, rank))
+          else pure (ForInStep.yield (basis, rank))
+    have rank : Nat := __s.snd
+    pure rank).run

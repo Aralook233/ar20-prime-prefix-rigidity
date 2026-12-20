@@ -1,0 +1,4 @@
+h=20 N=40: sampled 3000 random m-row bases; coverage mean 299.6 max 369 min 220 zeros 0 (9.1s)
+   greedy cover from sample: size 11 covered 1024/1024
+   chosen bases: [[369, 367, 347, 325, 292, 281, 301, 328, 318, 323, 287]]
+   saved chosen bases to random_cover json

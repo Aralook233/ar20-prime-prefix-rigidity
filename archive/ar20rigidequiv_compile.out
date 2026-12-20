@@ -1,0 +1,13 @@
+Ar20RigidEquiv.lean:106:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Ar20RigidEquiv.lean:184:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Conjectures.TriangleLogSaving.rigid_of_kernelSupportRigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.rigid_iff_kernelSupportRigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.TriangleLogSaving.forall_rigid_iff_forall_kernelSupportRigid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

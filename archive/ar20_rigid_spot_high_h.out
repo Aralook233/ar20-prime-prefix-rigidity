@@ -1,0 +1,4 @@
+m=6330 n=6329 D=31562 rank=6328 nullity=1 reached=True lastk=6331 processed=6331 rows_time=21.5 rank_time=5.5
+m=7541 n=7540 D=38335 rank=7539 nullity=1 reached=True lastk=7542 processed=7542 rows_time=32.7 rank_time=8.2
+m=13720 n=13719 D=74285 rank=13718 nullity=1 reached=True lastk=13728 processed=13728 rows_time=143.6 rank_time=36.1
+exit=0

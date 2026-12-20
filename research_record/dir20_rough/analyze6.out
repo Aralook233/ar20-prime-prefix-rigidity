@@ -1,0 +1,130 @@
+======================================================================
+D,t,g,n 88 89 1 39 rankF 37 rankB 38 codim 1 n(B\F*) 2
+B\F* = [6, 25]
+rough composite: [(6, 83, 169, [13, 13])]
+prime-valued: [(25, 64, 131)]
+dim K_F 2 quotient dual dim 1
+quotient basis size 1
+  dual wt 21 supp [1, 4, 5, 7, 8, 14, 17, 19, 20, 22, 25, 32, 43, 49, 50, 62, 67, 73, 77, 80, 85]
+   evals rough: [(6, 1)]
+   evals prime: [(25, 1)]
+   evals all BF: [(6, 1), (25, 1)]
+  add 6 rank 38 fills True
+  add 25 rank 38 fills True
+rank F + all rough = 38
+rank F + prime-skipped = 38
+======================================================================
+D,t,g,n 95 98 3 32 rankF 30 rankB 31 codim 1 n(B\F*) 12
+B\F* = [9, 10, 13, 15, 16, 18, 21, 25, 30, 31, 34, 36]
+rough composite: [(15, 83, 169, [13, 13])]
+prime-valued: [(9, 89, 181), (10, 88, 179), (13, 85, 173), (16, 82, 167), (18, 80, 163), (21, 77, 157), (25, 73, 149), (30, 68, 139), (31, 67, 137), (34, 64, 131), (36, 62, 127)]
+dim K_F 2 quotient dual dim 1
+quotient basis size 1
+  dual wt 2 supp [10, 47]
+   evals rough: [(15, 0)]
+   evals prime: [(9, 1), (10, 0), (13, 1), (16, 0), (18, 0), (21, 0), (25, 0), (30, 0), (31, 0), (34, 1), (36, 0)]
+   evals all BF: [(9, 1), (10, 0), (13, 1), (15, 0), (16, 0), (18, 0), (21, 0), (25, 0), (30, 0), (31, 0), (34, 1), (36, 0)]
+  add 9 rank 31 fills True
+  add 10 rank 30 fills False
+  add 13 rank 31 fills True
+  add 15 rank 30 fills False
+  add 16 rank 30 fills False
+  add 18 rank 30 fills False
+  add 21 rank 30 fills False
+  add 25 rank 30 fills False
+  add 30 rank 30 fills False
+  add 31 rank 30 fills False
+  add 34 rank 31 fills True
+  add 36 rank 30 fills False
+rank F + all rough = 30
+rank F + prime-skipped = 31
+======================================================================
+D,t,g,n 95 98 3 33 rankF 31 rankB 32 codim 1 n(B\F*) 11
+B\F* = [9, 10, 13, 15, 16, 18, 21, 25, 31, 34, 36]
+rough composite: [(15, 83, 169, [13, 13])]
+prime-valued: [(9, 89, 181), (10, 88, 179), (13, 85, 173), (16, 82, 167), (18, 80, 163), (21, 77, 157), (25, 73, 149), (31, 67, 137), (34, 64, 131), (36, 62, 127)]
+dim K_F 2 quotient dual dim 1
+quotient basis size 1
+  dual wt 2 supp [10, 47]
+   evals rough: [(15, 0)]
+   evals prime: [(9, 1), (10, 0), (13, 1), (16, 0), (18, 0), (21, 1), (25, 0), (31, 0), (34, 1), (36, 0)]
+   evals all BF: [(9, 1), (10, 0), (13, 1), (15, 0), (16, 0), (18, 0), (21, 1), (25, 0), (31, 0), (34, 1), (36, 0)]
+  add 9 rank 32 fills True
+  add 10 rank 31 fills False
+  add 13 rank 32 fills True
+  add 15 rank 31 fills False
+  add 16 rank 31 fills False
+  add 18 rank 31 fills False
+  add 21 rank 32 fills True
+  add 25 rank 31 fills False
+  add 31 rank 31 fills False
+  add 34 rank 32 fills True
+  add 36 rank 31 fills False
+rank F + all rough = 31
+rank F + prime-skipped = 32
+======================================================================
+D,t,g,n 95 98 3 33 rankF 31 rankB 32 codim 1 n(B\F*) 11
+B\F* = [9, 10, 13, 16, 18, 21, 25, 30, 31, 34, 36]
+rough composite: []
+prime-valued: [(9, 89, 181), (10, 88, 179), (13, 85, 173), (16, 82, 167), (18, 80, 163), (21, 77, 157), (25, 73, 149), (30, 68, 139), (31, 67, 137), (34, 64, 131), (36, 62, 127)]
+dim K_F 2 quotient dual dim 1
+quotient basis size 1
+  dual wt 2 supp [10, 47]
+   evals rough: []
+   evals prime: [(9, 1), (10, 0), (13, 1), (16, 0), (18, 0), (21, 0), (25, 0), (30, 0), (31, 0), (34, 1), (36, 1)]
+   evals all BF: [(9, 1), (10, 0), (13, 1), (16, 0), (18, 0), (21, 0), (25, 0), (30, 0), (31, 0), (34, 1), (36, 1)]
+  add 9 rank 32 fills True
+  add 10 rank 31 fills False
+  add 13 rank 32 fills True
+  add 16 rank 31 fills False
+  add 18 rank 31 fills False
+  add 21 rank 31 fills False
+  add 25 rank 31 fills False
+  add 30 rank 31 fills False
+  add 31 rank 31 fills False
+  add 34 rank 32 fills True
+  add 36 rank 32 fills True
+rank F + all rough = 31
+rank F + prime-skipped = 32
+======================================================================
+D,t,g,n 95 98 3 34 rankF 32 rankB 33 codim 1 n(B\F*) 10
+B\F* = [9, 10, 13, 16, 18, 21, 25, 31, 34, 36]
+rough composite: []
+prime-valued: [(9, 89, 181), (10, 88, 179), (13, 85, 173), (16, 82, 167), (18, 80, 163), (21, 77, 157), (25, 73, 149), (31, 67, 137), (34, 64, 131), (36, 62, 127)]
+dim K_F 2 quotient dual dim 1
+quotient basis size 1
+  dual wt 2 supp [10, 47]
+   evals rough: []
+   evals prime: [(9, 1), (10, 0), (13, 1), (16, 0), (18, 0), (21, 1), (25, 0), (31, 0), (34, 1), (36, 1)]
+   evals all BF: [(9, 1), (10, 0), (13, 1), (16, 0), (18, 0), (21, 1), (25, 0), (31, 0), (34, 1), (36, 1)]
+  add 9 rank 33 fills True
+  add 10 rank 32 fills False
+  add 13 rank 33 fills True
+  add 16 rank 32 fills False
+  add 18 rank 32 fills False
+  add 21 rank 33 fills True
+  add 25 rank 32 fills False
+  add 31 rank 32 fills False
+  add 34 rank 33 fills True
+  add 36 rank 33 fills True
+rank F + all rough = 32
+rank F + prime-skipped = 33
+======================================================================
+D,t,g,n 97 98 1 39 rankF 37 rankB 38 codim 1 n(B\F*) 6
+B\F* = [4, 9, 10, 16, 21, 25]
+rough composite: []
+prime-valued: [(4, 94, 191), (9, 89, 181), (10, 88, 179), (16, 82, 167), (21, 77, 157), (25, 73, 149)]
+dim K_F 2 quotient dual dim 1
+quotient basis size 1
+  dual wt 24 supp [1, 2, 7, 10, 13, 17, 19, 25, 28, 29, 32, 34, 38, 40, 43, 49, 50, 52, 53, 55, 64, 80, 83, 95]
+   evals rough: []
+   evals prime: [(4, 0), (9, 1), (10, 1), (16, 0), (21, 0), (25, 1)]
+   evals all BF: [(4, 0), (9, 1), (10, 1), (16, 0), (21, 0), (25, 1)]
+  add 4 rank 37 fills False
+  add 9 rank 38 fills True
+  add 10 rank 38 fills True
+  add 16 rank 37 fills False
+  add 21 rank 37 fills False
+  add 25 rank 38 fills True
+rank F + all rough = 37
+rank F + prime-skipped = 38

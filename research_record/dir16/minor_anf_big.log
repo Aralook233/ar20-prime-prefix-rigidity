@@ -1,0 +1,15 @@
+=== h=16 N=56 m=8 Hcount=256 distinct greedy bases=44
+ R=[3, 6, 9, 11, 12, 15, 16, 18] freq=92 coverage=92 ANFdeg=7 n_hyperplane_factors=0 residual_is_one=False (0.0s)
+ R=[3, 6, 9, 11, 12, 15, 16, 21] freq=32 coverage=89 ANFdeg=8 n_hyperplane_factors=0 residual_is_one=False (0.0s)
+ R=[3, 6, 9, 11, 12, 15, 16, 23] freq=22 coverage=87 ANFdeg=8 n_hyperplane_factors=0 residual_is_one=False (0.0s)
+ random R=[12, 18, 26, 33, 37, 39, 41, 42] coverage=73 ANFdeg=8 n_hyperplane_factors=0 residual_is_one=False
+=== h=18 N=56 m=9 Hcount=512 distinct greedy bases=67
+ R=[3, 6, 9, 11, 12, 15, 16, 18, 21] freq=179 coverage=179 ANFdeg=9 n_hyperplane_factors=0 residual_is_one=False (0.1s)
+ R=[3, 6, 9, 11, 12, 15, 16, 18, 23] freq=80 coverage=168 ANFdeg=8 n_hyperplane_factors=0 residual_is_one=False (0.1s)
+ R=[3, 6, 9, 11, 12, 15, 16, 18, 24] freq=44 coverage=173 ANFdeg=9 n_hyperplane_factors=0 residual_is_one=False (0.1s)
+ random R=[12, 18, 26, 33, 37, 39, 41, 42, 54] coverage=153 ANFdeg=9 n_hyperplane_factors=0 residual_is_one=False
+=== h=20 N=56 m=10 Hcount=1024 distinct greedy bases=97
+ R=[3, 6, 9, 11, 12, 15, 16, 18, 21, 23] freq=358 coverage=358 ANFdeg=9 n_hyperplane_factors=0 residual_is_one=False (0.4s)
+ R=[3, 6, 9, 11, 12, 15, 16, 18, 21, 24] freq=155 coverage=336 ANFdeg=9 n_hyperplane_factors=0 residual_is_one=False (0.4s)
+ R=[3, 6, 9, 11, 12, 15, 16, 18, 21, 26] freq=72 coverage=327 ANFdeg=10 n_hyperplane_factors=0 residual_is_one=False (0.4s)
+ random R=[9, 12, 18, 26, 33, 37, 39, 41, 42, 54] coverage=341 ANFdeg=10 n_hyperplane_factors=0 residual_is_one=False

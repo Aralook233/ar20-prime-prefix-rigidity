@@ -1,0 +1,29 @@
+start n,D 861 2309
+tested 10 t 2344 n 871 time 0.8
+tested 20 t 2393 n 881 time 1.5
+tested 30 t 2443 n 891 time 2.3
+tested 40 t 2482 n 901 time 3.1
+tested 50 t 2510 n 911 time 4.0
+tested 60 t 2555 n 921 time 4.9
+tested 70 t 2612 n 931 time 6.0
+tested 80 t 2653 n 941 time 7.0
+tested 90 t 2705 n 951 time 8.1
+tested 100 t 2738 n 961 time 9.2
+tested 110 t 2780 n 971 time 10.2
+tested 120 t 2825 n 981 time 11.4
+tested 130 t 2867 n 991 time 12.6
+tested 140 t 2909 n 1001 time 13.9
+tested 150 t 2938 n 1011 time 15.2
+tested 160 t 3002 n 1021 time 16.5
+tested 170 t 3043 n 1031 time 17.8
+tested 180 t 3085 n 1041 time 19.0
+tested 190 t 3130 n 1051 time 20.5
+tested 200 t 3163 n 1061 time 22.1
+tested 210 t 3197 n 1071 time 23.7
+tested 220 t 3263 n 1081 time 25.2
+tested 230 t 3302 n 1091 time 26.8
+tested 240 t 3349 n 1101 time 28.5
+tested 250 t 3394 n 1111 time 30.3
+tested 260 t 3433 n 1121 time 32.1
+tested 270 t 3479 n 1131 time 33.9
+done tested targets 277 fails 0 final n 1138 D 3499 time 35.2

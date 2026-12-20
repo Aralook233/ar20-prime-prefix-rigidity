@@ -1,0 +1,131 @@
+h=2 boundaryBadH=2 primPairs=3 elapsed=0.0
+  H=5 nv=2 rank=2 extras=[G=2 prim=1 t=1 F=11]
+  H=7 nv=2 rank=2 extras=[G=5 prim=1 t=0 F=11; G=2 prim=1 t=1 F=11]
+h=3 boundaryBadH=2 primPairs=0 elapsed=0.0
+  H=9 nv=2 rank=2 extras=[G=6 prim=0 t=1 F=11]
+  H=f nv=2 rank=2 extras=[G=9 prim=0 t=0 F=11; G=6 prim=0 t=1 F=11]
+h=4 boundaryBadH=3 primPairs=1 elapsed=0.0
+  H=11 nv=3 rank=3 extras=[G=a prim=0 t=1 F=11]
+  H=1b nv=3 rank=3 extras=[G=11 prim=0 t=0 F=11; G=a prim=0 t=1 F=11; G=4 prim=1 t=2 F=15]
+  H=15 nv=3 rank=3 extras=[G=e prim=0 t=1 F=11]
+h=5 boundaryBadH=3 primPairs=0 elapsed=0.0
+  H=33 nv=3 rank=3 extras=[G=2d prim=0 t=0 F=11; G=1e prim=0 t=1 F=11]
+  H=2d nv=3 rank=3 extras=[G=21 prim=0 t=0 F=15; G=12 prim=0 t=1 F=11; G=c prim=0 t=2 F=15]
+  H=3f nv=3 rank=3 extras=[G=2d prim=0 t=0 F=11; G=12 prim=0 t=1 F=11]
+h=6 boundaryBadH=4 primPairs=2 elapsed=0.0
+  H=41 nv=4 rank=4 extras=[G=1c prim=0 t=2 F=15]
+  H=77 nv=4 rank=4 extras=[G=63 prim=0 t=0 F=15; G=14 prim=0 t=2 F=15]
+  H=49 nv=4 rank=4 extras=[G=36 prim=1 t=1 F=12]
+  H=6b nv=4 rank=4 extras=[G=14 prim=1 t=2 F=16]
+h=7 boundaryBadH=3 primPairs=0 elapsed=0.0
+  H=c3 nv=4 rank=4 extras=[G=24 prim=0 t=2 F=15]
+  H=99 nv=4 rank=4 extras=[G=3c prim=0 t=2 F=15]
+  H=bd nv=4 rank=4 extras=[G=81 prim=0 t=0 F=16; G=3c prim=0 t=2 F=16]
+h=8 boundaryBadH=5 primPairs=5 elapsed=0.0
+  H=145 nv=5 rank=5 extras=[G=139 prim=1 t=0 F=18; G=7c prim=1 t=2 F=18]
+  H=1c7 nv=5 rank=5 extras=[G=183 prim=0 t=0 F=16; G=44 prim=0 t=2 F=16]
+  H=111 nv=5 rank=5 extras=[G=6c prim=0 t=2 F=16]
+  H=1bb nv=5 rank=5 extras=[G=54 prim=1 t=2 F=16]
+  H=1ff nv=5 rank=5 extras=[G=1bb prim=1 t=0 F=16; G=44 prim=1 t=2 F=16]
+h=9 boundaryBadH=1 primPairs=0 elapsed=0.0
+  H=3cf nv=5 rank=5 extras=[G=34b prim=0 t=0 F=18; G=84 prim=0 t=2 F=18]
+h=10 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=11 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=12 boundaryBadH=4 primPairs=7 elapsed=0.0
+  H=1fbf nv=7 rank=7 extras=[G=1249 prim=1 t=0 F=37; G=df6 prim=1 t=1 F=37]
+  H=1249 nv=7 rank=7 extras=[G=6ac prim=1 t=2 F=26]
+  H=1aeb nv=7 rank=7 extras=[G=14a5 prim=1 t=0 F=36; G=e4e prim=1 t=1 F=36]
+  H=19f3 nv=7 rank=7 extras=[G=1953 prim=1 t=0 F=26; G=a0 prim=1 t=5 F=26]
+h=13 boundaryBadH=4 primPairs=0 elapsed=0.0
+  H=2a15 nv=7 rank=7 extras=[G=1e0 prim=0 t=5 F=26]
+  H=2f3d nv=7 rank=7 extras=[G=12d2 prim=0 t=1 F=36]
+  H=20c1 nv=7 rank=7 extras=[G=161a prim=0 t=1 F=37]
+  H=36db nv=7 rank=7 extras=[G=bf4 prim=0 t=2 F=26]
+h=14 boundaryBadH=4 primPairs=0 elapsed=0.0
+  H=5e3d nv=8 rank=8 extras=[G=21c2 prim=0 t=1 F=37]
+  H=6143 nv=8 rank=8 extras=[G=5b6d prim=0 t=0 F=37; G=3a2e prim=0 t=1 F=37]
+  H=7147 nv=8 rank=8 extras=[G=4631 prim=0 t=0 F=36; G=3776 prim=0 t=1 F=36]
+  H=4491 nv=8 rank=8 extras=[G=2bea prim=0 t=1 F=36]
+h=15 boundaryBadH=4 primPairs=0 elapsed=0.0
+  H=e247 nv=8 rank=8 extras=[G=8001 prim=0 t=0 F=37; G=6246 prim=0 t=1 F=37]
+  H=cdb3 nv=8 rank=8 extras=[G=b18d prim=0 t=0 F=36; G=7c3e prim=0 t=1 F=36]
+  H=93c9 nv=8 rank=8 extras=[G=599a prim=0 t=1 F=36]
+  H=a3c5 nv=8 rank=8 extras=[G=4e72 prim=0 t=1 F=37]
+h=16 boundaryBadH=9 primPairs=2 elapsed=0.0
+  H=1b45b nv=9 rank=9 extras=[G=15ef5 prim=0 t=0 F=36; G=eaae prim=0 t=1 F=36]
+  H=15835 nv=9 rank=9 extras=[G=9112 prim=0 t=1 F=37]
+  H=156d5 nv=9 rank=9 extras=[G=8442 prim=0 t=1 F=36]
+  H=19ab3 nv=9 rank=9 extras=[G=17ffd prim=0 t=0 F=37; G=e54e prim=0 t=1 F=37]
+  H=126c9 nv=9 rank=9 extras=[G=a6ca prim=0 t=1 F=37]
+  H=1e44f nv=9 rank=9 extras=[G=136d9 prim=0 t=0 F=37; G=d296 prim=0 t=1 F=37]
+  H=1b39b nv=9 rank=9 extras=[G=11931 prim=1 t=0 F=36; G=aaaa prim=1 t=1 F=36]
+  H=13d79 nv=9 rank=9 extras=[G=bd7a prim=0 t=1 F=36]
+  H=1dff7 nv=9 rank=9 extras=[G=10c61 prim=0 t=0 F=36; G=d396 prim=0 t=1 F=36]
+h=17 boundaryBadH=9 primPairs=0 elapsed=0.0
+  H=26019 nv=9 rank=9 extras=[G=174ba prim=0 t=1 F=36]
+  H=2d4ad nv=9 rank=9 extras=[G=1fffe prim=0 t=1 F=36]
+  H=3e85f nv=9 rank=9 extras=[G=25b69 prim=0 t=0 F=37; G=1b336 prim=0 t=1 F=37]
+  H=2dced nv=9 rank=9 extras=[G=13ff2 prim=0 t=1 F=36]
+  H=36b5b nv=9 rank=9 extras=[G=28005 prim=0 t=0 F=37; G=1eb5e prim=0 t=1 F=37]
+  H=22cd1 nv=9 rank=9 extras=[G=177ba prim=0 t=1 F=37]
+  H=3fb7f nv=9 rank=9 extras=[G=277b9 prim=0 t=0 F=36; G=18cc6 prim=0 t=1 F=36]
+  H=2afd5 nv=9 rank=9 extras=[G=12fd2 prim=0 t=1 F=37]
+  H=3478b nv=9 rank=9 extras=[G=28005 prim=0 t=0 F=36; G=1c78e prim=0 t=1 F=36]
+h=18 boundaryBadH=19 primPairs=2 elapsed=0.0
+  H=54015 nv=10 rank=10 extras=[G=25252 prim=0 t=1 F=37]
+  H=6a02b nv=10 rank=10 extras=[G=53de5 prim=0 t=0 F=36; G=39dce prim=0 t=1 F=36]
+  H=4c519 nv=10 rank=10 extras=[G=2baea prim=0 t=1 F=37]
+  H=67573 nv=10 rank=10 extras=[G=5edbd prim=0 t=0 F=37; G=398ce prim=0 t=1 F=37]
+  H=7f07f nv=10 rank=10 extras=[G=48009 prim=0 t=0 F=37; G=37076 prim=0 t=1 F=37]
+  H=40d81 nv=10 rank=10 extras=[G=2954a prim=0 t=1 F=36]
+  H=41ac1 nv=10 rank=10 extras=[G=35556 prim=0 t=1 F=36]
+  H=7b26f nv=10 rank=10 extras=[G=48009 prim=0 t=0 F=36; G=33266 prim=0 t=1 F=36; G=6fb0 prim=1 t=4 F=36]
+  H=70d87 nv=10 rank=10 extras=[G=41241 prim=0 t=0 F=37; G=31fc6 prim=0 t=1 F=37]
+  H=6888b nv=10 rank=10 extras=[G=57ff5 prim=0 t=0 F=37; G=3f77e prim=0 t=1 F=37]
+  H=5c89d nv=10 rank=10 extras=[G=24892 prim=0 t=1 F=36]
+  H=76537 nv=10 rank=10 extras=[G=42521 prim=0 t=0 F=36; G=34016 prim=0 t=1 F=36]
+  H=438e1 nv=10 rank=10 extras=[G=2d55a prim=0 t=1 F=37]
+  H=4cd99 nv=10 rank=10 extras=[G=1dadc prim=1 t=2 F=36]
+  H=4dad9 nv=10 rank=10 extras=[G=2e73a prim=0 t=1 F=36]
+  H=5bded nv=10 rank=10 extras=[G=23de2 prim=0 t=1 F=37]
+  H=77df7 nv=10 rank=10 extras=[G=57df5 prim=0 t=0 F=36; G=20002 prim=0 t=1 F=36]
+  H=67773 nv=10 rank=10 extras=[G=598cd prim=0 t=0 F=36; G=3efbe prim=0 t=1 F=36]
+  H=51fc5 nv=10 rank=10 extras=[G=23ae2 prim=0 t=1 F=36]
+h=19 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=20 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=21 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=22 boundaryBadH=2 primPairs=2 elapsed=0.0
+  H=405d01 nv=12 rank=12 extras=[G=2a9caa prim=1 t=1 F=44]
+  H=527f25 nv=12 rank=12 extras=[G=3988ce prim=1 t=1 F=44]
+h=23 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=24 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=25 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=26 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=27 boundaryBadH=0 primPairs=0 elapsed=0.0
+h=28 boundaryBadH=1 primPairs=1 elapsed=0.0
+  H=1169b2d1 nv=15 rank=15 extras=[G=af9f3ea prim=1 t=1 F=56]
+h=29 boundaryBadH=0 primPairs=0 elapsed=0.1
+h=30 boundaryBadH=0 primPairs=0 elapsed=0.1
+h=31 boundaryBadH=0 primPairs=0 elapsed=0.1
+h=32 boundaryBadH=0 primPairs=0 elapsed=0.2
+h=33 boundaryBadH=0 primPairs=0 elapsed=0.3
+h=34 boundaryBadH=0 primPairs=0 elapsed=0.4
+h=35 boundaryBadH=0 primPairs=0 elapsed=0.6
+h=36 boundaryBadH=0 primPairs=0 elapsed=0.9
+h=37 boundaryBadH=0 primPairs=0 elapsed=1.3
+h=38 boundaryBadH=0 primPairs=0 elapsed=2.1
+h=39 boundaryBadH=0 primPairs=0 elapsed=2.9
+h=40 boundaryBadH=0 primPairs=0 elapsed=4.6
+h=41 boundaryBadH=0 primPairs=0 elapsed=6.4
+h=42 boundaryBadH=0 primPairs=0 elapsed=10.1
+h=43 boundaryBadH=0 primPairs=0 elapsed=13.9
+h=44 boundaryBadH=0 primPairs=0 elapsed=22.1
+h=45 boundaryBadH=0 primPairs=0 elapsed=30.1
+h=46 boundaryBadH=0 primPairs=0 elapsed=47.4
+h=47 boundaryBadH=0 primPairs=0 elapsed=65.9
+h=48 boundaryBadH=0 primPairs=0 elapsed=103.4
+h=49 boundaryBadH=0 primPairs=0 elapsed=141.8
+h=50 boundaryBadH=0 primPairs=0 elapsed=221.8
+h=51 boundaryBadH=0 primPairs=0 elapsed=306.3
+h=52 boundaryBadH=0 primPairs=0 elapsed=479.0
+TOTAL primPairs=25

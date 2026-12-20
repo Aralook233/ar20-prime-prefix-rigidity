@@ -1,0 +1,24 @@
+30 n 29 D 55 g 7 |B| 31 rank 28 Lstar 50 ratio 1.069 time 0.0
+31 n 30 D 62 g 2 |B| 34 rank 29 Lstar 55 ratio 1.133 time 0.0
+32 n 31 D 64 g 3 |B| 36 rank 30 Lstar 56 ratio 1.161 time 0.0
+33 n 32 D 67 g 1 |B| 36 rank 31 Lstar 62 ratio 1.125 time 0.0
+34 n 33 D 68 g 5 |B| 39 rank 32 Lstar 55 ratio 1.182 time 0.0
+35 n 34 D 73 g 1 |B| 40 rank 33 Lstar 58 ratio 1.176 time 0.0
+40 n 39 D 85 g 3 |B| 49 rank 38 Lstar 65 ratio 1.256 time 0.0
+50 n 49 D 113 g 2 |B| 66 rank 48 Lstar 76 ratio 1.347 time 0.0
+60 n 59 D 139 g 1 |B| 81 rank 58 Lstar 99 ratio 1.373 time 0.0
+70 n 69 D 173 g 2 |B| 106 rank 68 Lstar 106 ratio 1.536 time 0.0
+80 n 79 D 203 g 5 |B| 128 rank 78 Lstar 116 ratio 1.62 time 0.0
+90 n 89 D 230 g 2 |B| 143 rank 88 Lstar 140 ratio 1.607 time 0.0
+100 n 99 D 269 g 3 |B| 173 rank 98 Lstar 147 ratio 1.747 time 0.0
+110 n 109 D 299 g 3 |B| 193 rank 108 Lstar 156 ratio 1.771 time 0.1
+120 n 119 D 328 g 1 |B| 210 rank 118 Lstar 173 ratio 1.765 time 0.1
+130 n 129 D 365 g 3 |B| 239 rank 128 Lstar 189 ratio 1.853 time 0.1
+140 n 139 D 403 g 1 |B| 265 rank 138 Lstar 198 ratio 1.906 time 0.1
+150 n 149 D 430 g 7 |B| 286 rank 148 Lstar 211 ratio 1.919 time 0.2
+failures: []
+max Lstar: 213 at [(149, 213)]
+Lstar/n range: 1.4161073825503356 1.9375
+Lstar/D range: 0.4894117647058824 0.9253731343283582
+ratioB range: 1.0689655172413792 1.9246575342465753
+total time 0.2

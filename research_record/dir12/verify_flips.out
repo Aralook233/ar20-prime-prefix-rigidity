@@ -1,0 +1,54 @@
+======================================================================
+h 22 flip n= 42  2n+3: 87 old a= 0 new b=1 H= 0x527f25 nullity= 2
+   G= 0x3988ce G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [1, 1, 0]  -> integers [87, 89, 91]
+======================================================================
+h 22 flip n= 43  2n+3: 89 old a= 1 new b=0 H= 0x405d01 nullity= 2
+   G= 0x2a9caa G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 0, 0]  -> integers [87, 89, 91]
+======================================================================
+h 22 flip n= 44  2n+3: 91 old a= 0 new b=1 H= 0x405d01 nullity= 2
+   G= 0x2a9caa G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 1, 1]  -> integers [87, 89, 91]
+======================================================================
+h 24 flip n= 42  2n+3: 87 old a= 0 new b=1 H= 0x1ae6ceb nullity= 2
+   G= 0x155d755 G==H? False first violation n= None  2n+3= None
+   G= 0xfbbbbe G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 1, 0]  -> integers [95, 97, 99]
+======================================================================
+h 24 flip n= 43  2n+3: 89 old a= 1 new b=0 H= 0x1c19307 nullity= 2
+   G= 0x1144451 G==H? False first violation n= None  2n+3= None
+   G= 0xd5d756 G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 1, 0]  -> integers [95, 97, 99]
+======================================================================
+h 26 flip n= 43  2n+3: 89 old a= 1 new b=0 H= 0x7c6ab1f nullity= 2
+   G= 0x4ee53b9 G==H? False first violation n= None  2n+3= None
+   G= 0x328f8a6 G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [1, 0, 1]  -> integers [103, 105, 107]
+======================================================================
+h 28 flip n= 45  2n+3: 93 old a= 0 new b=1 H= 0x1d51b157 nullity= 2
+   G= 0x140bfa05 G==H? False first violation n= None  2n+3= None
+   G= 0x95a4b52 G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 1, 0]  -> integers [111, 113, 115]
+======================================================================
+h 28 flip n= 46  2n+3: 95 old a= 0 new b=1 H= 0x19ea0af3 nullity= 2
+   G= 0x19c7fc73 G==H? False first violation n= None  2n+3= None
+   G= 0x2df680 G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 1, 0]  -> integers [111, 113, 115]
+======================================================================
+h 28 flip n= 56  2n+3: 115 old a= 0 new b=1 H= 0x1169b2d1 nullity= 2
+   G= 0xaf9f3ea G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 1, 1]  -> integers [111, 113, 115]
+======================================================================
+h 16 flip n= 30  2n+3: 63 old a= 0 new b=1 H= 0x1cee7 nullity= 2
+   G= 0x15935 G==H? False first violation n= None  2n+3= None
+   G= 0x97d2 G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [1, 0, 1]  -> integers [63, 65, 67]
+======================================================================
+h 16 flip n= 31  2n+3: 65 old a= 0 new b=1 H= 0x15835 nullity= 2
+   G= 0x9112 G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 1, 1]  -> integers [63, 65, 67]
+======================================================================
+h 16 flip n= 32  2n+3: 67 old a= 1 new b=0 H= 0x15835 nullity= 2
+   G= 0x9112 G==H? False first violation n= None  2n+3= None
+   last bits b[2h-2..2h] = [0, 0, 0]  -> integers [63, 65, 67]

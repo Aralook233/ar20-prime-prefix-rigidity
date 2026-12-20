@@ -1,0 +1,36 @@
+OBJECT actual prefix m=3 (P_{m-1} true, P_m false)
+  S [0, 1]
+  n 2 D 1 t 2 g 1 |B| 0 rankB 0 n-1 1 P False rankAll 1 Rigid True nullityB 2 norm_nonconst 1
+  counts over 1 normalized witnesses: w1==0: 1 tight(T=t-W): 1 supp⊆U: 1 tail-zero: 1 both: 1
+  min-weight normalized witness: W [1] wt 1
+    T [1] |T| 1 t-W [1] T==t-W True T<=E True
+    W⊆[t-D,D]: True  W∩[0,t-D-1]: []
+OBJECT actual prefix m=26 (P_{m-1} true, P_m false)
+  S [0, 1, 2, 4, 5, 7, 8, 10, 13, 14, 17, 19, 20, 22, 25, 28, 29, 32, 34, 35, 38, 40, 43, 47, 49]
+  n 25 D 49 t 50 g 1 |B| 25 rankB 23 n-1 24 P False rankAll 24 Rigid True nullityB 2 norm_nonconst 1
+  counts over 1 normalized witnesses: w1==0: 0 tight(T=t-W): 0 supp⊆U: 1 tail-zero: 1 both: 1
+  min-weight normalized witness: W [1, 2, 4, 7, 8, 13, 19, 20, 22, 29, 35, 38, 47] wt 13
+    T [1, 16, 18, 21, 31, 36, 37, 42, 45, 48] |T| 10 t-W [3, 12, 15, 21, 28, 30, 31, 37, 42, 43, 46, 48, 49] T==t-W False T<=E True
+    W⊆[t-D,D]: True  W∩[0,t-D-1]: []
+OBJECT actual prefix m=4 Rigid-failure
+  S [0, 1, 2]
+  n 3 D 2 t 2 g 0 |B| 0 rankB 0 n-1 2 P False rankAll 1 Rigid False nullityB 3 norm_nonconst 3
+  counts over 3 normalized witnesses: w1==0: 1 tight(T=t-W): 0 supp⊆U: 1 tail-zero: 3 both: 1
+  min-weight normalized witness: W [1] wt 1
+    T [] |T| 0 t-W [1] T==t-W False T<=E True
+    W⊆[t-D,D]: True  W∩[0,t-D-1]: []
+OBJECT actual prefix m=8 Rigid-failure
+  S [0, 1, 2, 4, 5, 7, 8]
+  n 7 D 8 t 8 g 0 |B| 2 rankB 2 n-1 6 P False rankAll 5 Rigid False nullityB 5 norm_nonconst 15
+  counts over 15 normalized witnesses: w1==0: 1 tight(T=t-W): 0 supp⊆U: 7 tail-zero: 15 both: 7
+  min-weight normalized witness: W [1] wt 1
+    T [3, 4, 6, 7] |T| 4 t-W [7] T==t-W False T<=E True
+    W⊆[t-D,D]: True  W∩[0,t-D-1]: []
+chain P(S0,13)=True P(S0+13,22)= True P(S0+13+22,25)= False
+OBJECT chain S=[0,1,2,4]->13->22->25 final
+  S [0, 1, 2, 4, 13, 22]
+  n 6 D 22 t 25 g 3 |B| 19 rankB 4 n-1 5 P False rankAll 5 Rigid True nullityB 2 norm_nonconst 1
+  counts over 1 normalized witnesses: w1==0: 0 tight(T=t-W): 0 supp⊆U: 0 tail-zero: 0 both: 0
+  min-weight normalized witness: W [1] wt 1
+    T [3, 12, 21] |T| 3 t-W [24] T==t-W False T<=E True
+    W⊆[t-D,D]: False  W∩[0,t-D-1]: [1]

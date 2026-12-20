@@ -1,0 +1,72 @@
+h=0 Hcount=1 bad(dim!=1)=0 elapsed=0.1
+h=1 Hcount=1 bad(dim!=1)=0 elapsed=0.1
+h=2 Hcount=2 bad(dim!=1)=0 elapsed=0.1
+h=3 Hcount=2 bad(dim!=1)=0 elapsed=0.1
+h=4 Hcount=4 bad(dim!=1)=0 elapsed=0.1
+h=5 Hcount=4 bad(dim!=1)=0 elapsed=0.1
+h=6 Hcount=8 bad(dim!=1)=0 elapsed=0.1
+h=7 Hcount=8 bad(dim!=1)=0 elapsed=0.1
+h=8 Hcount=16 bad(dim!=1)=0 elapsed=0.1
+h=9 Hcount=16 bad(dim!=1)=0 elapsed=0.1
+h=10 Hcount=32 bad(dim!=1)=0 elapsed=0.1
+h=11 Hcount=32 bad(dim!=1)=0 elapsed=0.1
+h=12 Hcount=64 bad(dim!=1)=0 elapsed=0.1
+h=13 Hcount=64 bad(dim!=1)=0 elapsed=0.1
+h=14 Hcount=128 bad(dim!=1)=0 elapsed=0.2
+h=15 Hcount=128 bad(dim!=1)=0 elapsed=0.2
+h=16 Hcount=256 bad(dim!=1)=0 elapsed=0.2
+h=17 Hcount=256 bad(dim!=1)=0 elapsed=0.2
+h=18 Hcount=512 bad(dim!=1)=0 elapsed=0.2
+h=19 Hcount=512 bad(dim!=1)=0 elapsed=0.2
+h=20 Hcount=1024 bad(dim!=1)=0 elapsed=0.2
+h=21 Hcount=1024 bad(dim!=1)=0 elapsed=0.2
+h=22 Hcount=2048 bad(dim!=1)=0 elapsed=0.2
+h=23 Hcount=2048 bad(dim!=1)=0 elapsed=0.3
+h=24 Hcount=4096 bad(dim!=1)=1 elapsed=0.3
+  BAD H=167abcd
+h=25 Hcount=4096 bad(dim!=1)=1 elapsed=0.3
+  BAD H=3a8fc57
+h=26 Hcount=8192 bad(dim!=1)=3 elapsed=0.4
+  BAD H=64aaa93
+  BAD H=4f904f9
+  BAD H=6365363
+h=27 Hcount=8192 bad(dim!=1)=3 elapsed=0.4
+  BAD H=d0b0d0b
+  BAD H=a5af5a5
+  BAD H=adfffb5
+h=28 Hcount=16384 bad(dim!=1)=9 elapsed=0.5
+  BAD H=1f6000df
+  BAD H=1283b829
+  BAD H=171d171d
+  BAD H=13f555f9
+  BAD H=154d5655
+  BAD H=18cce663
+  BAD H=1eef1eef
+  BAD H=1b29f29b
+  BAD H=1b71b1db
+h=29 Hcount=16384 bad(dim!=1)=6 elapsed=0.5
+  BAD H=2d92d26d
+  BAD H=23312331
+  BAD H=3784c87b
+  BAD H=39273927
+  BAD H=29552aa5
+  BAD H=3fd7faff
+h=30 Hcount=32768 bad(dim!=1)=6 elapsed=0.6
+  BAD H=7266b327
+  BAD H=6ad6b5ab
+  BAD H=6eabeabb
+  BAD H=7edbedbf
+  BAD H=549ddc95
+  BAD H=4abffea9
+h=31 Hcount=32768 bad(dim!=1)=2 elapsed=0.6
+  BAD H=bf7bdefd
+  BAD H=fda665bf
+h=32 Hcount=65536 bad(dim!=1)=7 elapsed=0.8
+  BAD H=106eaaec1
+  BAD H=114210851
+  BAD H=1c18c6307
+  BAD H=1afd117eb
+  BAD H=1197c7d31
+  BAD H=1d8955237
+  BAD H=109ffff21
+TOTAL BAD 38

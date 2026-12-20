@@ -1,0 +1,8 @@
+t 85 dist max {1: 95} dist nonmax {} fails {'max': 0, 'nonmax': 0}
+t 88 dist max {1: 35} dist nonmax {1: 56} fails {'max': 0, 'nonmax': 0}
+t 110 dist max {1: 112} dist nonmax {1: 108} fails {'max': 0, 'nonmax': 0}
+t 145 dist max {1: 103} dist nonmax {1: 296} fails {'max': 0, 'nonmax': 0}
+t 203 dist max {1: 116} dist nonmax {1: 804} fails {'max': 0, 'nonmax': 0}
+t 269 dist max {1: 174} dist nonmax {1: 1496} fails {'max': 0, 'nonmax': 0}
+t 349 dist max {1: 127} dist nonmax {1: 2189} fails {'max': 0, 'nonmax': 0}
+t 500 dist max {1: 55} dist nonmax {1: 4040} fails {'max': 0, 'nonmax': 0}

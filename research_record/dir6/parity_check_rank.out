@@ -1,0 +1,63 @@
+m= 10 h= 2 k=1 #comp=5 rank=1 nullity=0
+m= 11 h= 3 k=1 #comp=5 rank=1 nullity=0
+m= 12 h= 2 k=1 #comp=7 rank=1 nullity=0
+m= 13 h= 2 k=1 #comp=8 rank=1 nullity=0
+m= 15 h= 4 k=2 #comp=9 rank=2 nullity=0
+m= 18 h= 2 k=1 #comp=13 rank=1 nullity=0
+m= 19 h= 4 k=2 #comp=15 rank=2 nullity=0
+m= 20 h= 4 k=2 #comp=16 rank=2 nullity=0
+m= 24 h=10 k=5 #comp=21 rank=5 nullity=0
+m= 26 h= 2 k=1 #comp=25 rank=1 nullity=0
+m= 27 h= 3 k=1 #comp=25 rank=1 nullity=0
+m= 30 h= 4 k=2 #comp=27 rank=2 nullity=0
+m= 31 h= 4 k=2 #comp=33 rank=2 nullity=0
+m= 34 h= 6 k=3 #comp=36 rank=3 nullity=0
+m= 35 h= 2 k=1 #comp=40 rank=1 nullity=0
+m= 41 h= 2 k=1 #comp=49 rank=1 nullity=0
+m= 42 h= 6 k=3 #comp=49 rank=3 nullity=0
+m= 46 h= 2 k=1 #comp=54 rank=1 nullity=0
+m= 48 h= 2 k=1 #comp=64 rank=1 nullity=0
+m= 50 h= 4 k=2 #comp=65 rank=2 nullity=0
+m= 53 h= 4 k=2 #comp=68 rank=2 nullity=0
+m= 54 h= 2 k=1 #comp=72 rank=1 nullity=0
+m= 56 h= 2 k=1 #comp=76 rank=1 nullity=0
+m= 57 h= 3 k=1 #comp=78 rank=1 nullity=0
+m= 60 h= 8 k=4 #comp=81 rank=4 nullity=0
+m= 61 h= 5 k=2 #comp=81 rank=2 nullity=0
+m= 62 h= 4 k=2 #comp=85 rank=2 nullity=0
+m= 64 h= 2 k=1 #comp=92 rank=1 nullity=0
+m= 65 h= 3 k=1 #comp=92 rank=1 nullity=0
+m= 67 h= 9 k=4 #comp=99 rank=4 nullity=0
+m= 69 h= 2 k=1 #comp=105 rank=1 nullity=0
+m= 70 h= 2 k=1 #comp=105 rank=1 nullity=0
+m= 71 h= 3 k=1 #comp=106 rank=1 nullity=0
+m= 72 h= 6 k=3 #comp=108 rank=3 nullity=0
+m= 73 h= 3 k=1 #comp=111 rank=1 nullity=0
+m= 74 h= 2 k=1 #comp=113 rank=1 nullity=0
+m= 77 h= 2 k=1 #comp=118 rank=1 nullity=0
+m= 78 h= 6 k=3 #comp=121 rank=3 nullity=0
+m= 79 h= 4 k=2 #comp=122 rank=2 nullity=0
+m= 82 h= 6 k=3 #comp=129 rank=3 nullity=0
+m= 83 h= 3 k=1 #comp=133 rank=1 nullity=0
+m= 86 h= 2 k=1 #comp=136 rank=1 nullity=0
+m= 87 h= 2 k=1 #comp=138 rank=1 nullity=0
+m= 89 h= 7 k=3 #comp=142 rank=3 nullity=0
+m= 90 h= 2 k=1 #comp=142 rank=1 nullity=0
+m= 91 h= 2 k=1 #comp=143 rank=1 nullity=0
+m= 92 h= 2 k=1 #comp=148 rank=1 nullity=0
+m= 93 h= 2 k=1 #comp=151 rank=1 nullity=0
+m= 95 h= 2 k=1 #comp=155 rank=1 nullity=0
+m= 96 h= 2 k=1 #comp=156 rank=1 nullity=0
+m= 98 h= 2 k=1 #comp=163 rank=1 nullity=0
+m= 99 h= 2 k=1 #comp=163 rank=1 nullity=0
+m=100 h= 2 k=1 #comp=171 rank=1 nullity=0
+m=103 h= 2 k=1 #comp=179 rank=1 nullity=0
+m=106 h= 4 k=2 #comp=183 rank=2 nullity=0
+m=107 h= 2 k=1 #comp=187 rank=1 nullity=0
+m=110 h= 6 k=3 #comp=191 rank=3 nullity=0
+m=111 h= 2 k=1 #comp=193 rank=1 nullity=0
+m=112 h= 2 k=1 #comp=195 rank=1 nullity=0
+m=113 h= 5 k=2 #comp=196 rank=2 nullity=0
+m=115 h= 2 k=1 #comp=201 rank=1 nullity=0
+m=116 h= 2 k=1 #comp=205 rank=1 nullity=0
+m=119 h= 2 k=1 #comp=208 rank=1 nullity=0

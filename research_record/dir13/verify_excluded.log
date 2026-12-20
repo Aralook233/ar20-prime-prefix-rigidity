@@ -1,0 +1,69 @@
+Dmax 175187 nprimes 29999
+T 9 phi 6 nfac 1 degs [6]
+   deg 6 hits [] count 0
+T 25 phi 20 nfac 1 degs [20]
+   deg 20 hits [] count 0
+T 27 phi 18 nfac 1 degs [18]
+   deg 18 hits [] count 0
+C:\Users\German\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\sympy\polys\polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+T 45 phi 24 nfac 2 degs [12, 12]
+   deg 12 hits [] count 0
+   deg 12 hits [] count 0
+T 49 phi 42 nfac 2 degs [21, 21]
+   deg 21 hits [] count 0
+   deg 21 hits [] count 0
+T 75 phi 40 nfac 2 degs [20, 20]
+   deg 20 hits [] count 0
+   deg 20 hits [] count 0
+T 81 phi 54 nfac 1 degs [54]
+   deg 54 hits [] count 0
+T 99 phi 60 nfac 2 degs [30, 30]
+   deg 30 hits [] count 0
+   deg 30 hits [] count 0
+T 121 phi 110 nfac 1 degs [110]
+   deg 110 hits [] count 0
+T 125 phi 100 nfac 1 degs [100]
+   deg 100 hits [] count 0
+T 135 phi 72 nfac 2 degs [36, 36]
+   deg 36 hits [] count 0
+   deg 36 hits [] count 0
+T 147 phi 84 nfac 2 degs [42, 42]
+   deg 42 hits [] count 0
+   deg 42 hits [] count 0
+T 153 phi 96 nfac 4 degs [24, 24, 24, 24]
+   deg 24 hits [] count 0
+   deg 24 hits [] count 0
+   deg 24 hits [] count 0
+   deg 24 hits [] count 0
+T 169 phi 156 nfac 1 degs [156]
+   deg 156 hits [] count 0
+T 175 phi 120 nfac 2 degs [60, 60]
+   deg 60 hits [] count 0
+   deg 60 hits [] count 0
+T 189 phi 108 nfac 6 degs [18, 18, 18, 18, 18, 18]
+   deg 18 hits [] count 0
+   deg 18 hits [] count 0
+   deg 18 hits [] count 0
+   deg 18 hits [] count 0
+   deg 18 hits [] count 0
+   deg 18 hits [] count 0
+T 207 phi 132 nfac 2 degs [66, 66]
+   deg 66 hits [] count 0
+   deg 66 hits [] count 0
+T 225 phi 120 nfac 2 degs [60, 60]
+   deg 60 hits [] count 0
+   deg 60 hits [] count 0
+T 243 phi 162 nfac 1 degs [162]
+   deg 162 hits [] count 0

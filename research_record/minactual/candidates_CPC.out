@@ -1,0 +1,8 @@
+S size 861 member checks True 623 t 2330
+B rows 1461 rankB 859 n-1 860 rankAll 860
+W0 all in S True wt 12
+T size 8 T subset E? True T∩Bidx empty? True
+T [43, 48, 52, 57, 2248, 2253, 2257, 2262]
+T==t-W? False
+W0 support⊆[t-D,D]=[21,2309]? True W∩[0,20] []
+tautological tail: S∩[0,20] [0, 1, 2, 4, 5, 7, 8, 10, 13, 14, 17, 19, 20]

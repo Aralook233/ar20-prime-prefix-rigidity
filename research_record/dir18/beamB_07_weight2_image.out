@@ -1,0 +1,12 @@
+m=32 D 64 n 31 h 3 deg g 0 |E| 28
+k 3 H=x^(D-k)+x^(D+k) support [61, 67] wt 2 g|H True
+preimage V exists: True
+V weight 27 inside S 14 outside S 13
+outside support [6, 12, 16, 26, 27, 36, 39, 41, 42, 48, 58, 60, 63]
+solution mod constant kernel (unique here since g=1): any preimage violates support S
+m=30 D=55 gdeg=4 |E|=24 wt2_gdiv=11 in_image=11 firstk=[9, 12, 15, 24, 27, 30, 33, 42] outside_counts=[15, 11, 9, 9, 15, 11, 13, 11]
+m=32 D=64 gdeg=0 |E|=28 wt2_gdiv=28 in_image=28 firstk=[3, 5, 12, 14, 15, 17, 18, 20] outside_counts=[13, 21, 17, 17, 19, 15, 17, 19]
+m=34 D=68 gdeg=6 |E|=29 wt2_gdiv=3 in_image=3 firstk=[30, 45, 60] outside_counts=[17, 15, 13]
+m=35 D=73 gdeg=2 |E|=33 wt2_gdiv=33 in_image=17 firstk=[6, 10, 12, 22, 24, 34, 36, 40] outside_counts=[18, 17, 14, 20, 17, 24, 21, 17]
+m=50 D=113 gdeg=4 |E|=47 wt2_gdiv=12 in_image=12 firstk=[5, 20, 30, 35, 60, 65, 75, 80] outside_counts=[29, 29, 33, 33, 33, 35, 31, 31]
+m=60 D=139 gdeg=8 |E|=58 wt2_gdiv=7 in_image=7 firstk=[30, 45, 60, 90, 105, 120, 135] outside_counts=[43, 35, 45, 41, 39, 39, 41]

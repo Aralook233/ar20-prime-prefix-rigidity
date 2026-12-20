@@ -1,0 +1,8 @@
+audit n 861 D 2309 composites in S 238
+S at 2330 (859, 860, 2309) at 2317 (860, 860, 2309)
+delete 2254 from FAILING audit S: n 860 D 2309 rank/target (859, 859, 2309) time 1.2
+delete 83 from FAILING audit S: n 860 D 2309 rank/target (859, 859, 2309) time 2.4
+S\ 2254 passes? True
+  from S\ 2254 : tested 237 deletions, failures 0 time 141.7
+S\ 83 passes? True
+  from S\ 83 : tested 237 deletions, failures 0 time 462.2

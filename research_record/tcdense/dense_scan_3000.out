@@ -1,0 +1,6 @@
+t range 1000 3000 count 479
+done 100 / 479 last 1387 elapsed 17.0
+done 200 / 479 last 1802 elapsed 46.8
+done 300 / 479 last 2222 elapsed 95.8
+done 400 / 479 last 2653 elapsed 176.9
+TOTAL 479 bad 0
